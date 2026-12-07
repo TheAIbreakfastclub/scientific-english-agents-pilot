@@ -294,6 +294,8 @@
     .am-panel.is-current { display:block; }
     .am-controls { padding:18px 25px 22px; background:#0b1c22; border-top:1px solid #d5c29333; }
     .am-controlrow { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+    .am-controls button:disabled { opacity:.65; cursor:default; }
+    @media (max-width: 1030px) and (min-width:851px) { .nav-wrap { gap:16px; } .nav-links { gap:12px; } .nav-links a { white-space:nowrap; } }
     .am-controls button { border:1px solid #56766e; border-radius:8px; background:#142e32; color:#edf4e9; padding:10px 14px; font:600 12px 'Space Grotesk',sans-serif; min-height:42px; }
     .am-controls button:hover { border-color:#d6b77c; }
     .am-controls button:focus-visible, .am-controls input:focus-visible { outline:3px solid #e0bb7e; outline-offset:3px; }
@@ -325,6 +327,11 @@
       .am-topline,.am-controls { padding-inline:15px; }
       .am-chapters { grid-template-columns:repeat(3,1fr); }
       .am-title { font-size:clamp(35px,8vw,48px); }
+      .am-stage { grid-template-columns:minmax(0,1fr); }
+      .am-controls { padding-bottom:16px; }
+      .am-range { flex-basis:100%; order:4; }
+      .am-time { margin-left:auto; }
+      .am-chapters button { min-height:44px; }
       .am-description { font-size:14px; }
     }
     @media (prefers-reduced-motion:reduce) {
@@ -587,7 +594,7 @@
   const panels=Array.from(theatre.querySelectorAll('[data-am-panel]'));
   const chapters=Array.from(theatre.querySelectorAll('[data-am-chapter]'));
   const particles=get('am-particles'), orbit=get('am-orbit'), copy=theatre.querySelector('.am-copy');
-  let position=0, playing=false, handle=0, started=0, previous=-1, lastChapter=-1;
+  let position=0, playing=false, handle=0, started=0, previous=-1, lastChapter=-1, pendingStart=false;
   const format=s=>'00:'+String(Math.floor(s)).padStart(2,'0');
   function render(seconds) {
     position=Math.max(0,Math.min(total,seconds));
@@ -608,7 +615,7 @@
     }
     if(!reduce.matches){
       const phase=Math.min(1,Math.max(0,(t-scene[0])/.8));
-      const smooth=phase*phase*(3-2*phase);
+      const smooth=playing ? phase*phase*(3-2*phase) : 1;
       particles.setAttribute('transform','rotate('+(t*3).toFixed(2)+' 210 145)');
       orbit.setAttribute('transform','rotate('+(-t*1.7).toFixed(2)+' 210 145)');
       copy.style.opacity=String(.72+.28*smooth);
@@ -625,9 +632,11 @@
   }
   function stop(message){
     playing=false;
+    pendingStart=false;
     if(handle) cancelAnimationFrame(handle);
     handle=0;
-    play.textContent=position>=total?'▶ Replay film':'▶ Play film';
+    play.textContent=reduce.matches?'Motion off':position>=total?'▶ Replay film':'▶ Play film';
+    render(position);
     if(message) get('am-status').textContent=message;
   }
   function tick(now){
@@ -644,19 +653,36 @@
     play.textContent=reduce.matches?'Motion off':'▶ Play film';
     play.title=reduce.matches?'Reduced motion is enabled. Use the chapter buttons or slider.':'';
   }
-  play.addEventListener('click',()=>{
-    if(playing){stop('Paused.');return;}
-    if(reduce.matches)return;
+  function start(){
+    pendingStart=false;
+    if(playing || reduce.matches || document.hidden)return;
     if(position>=total)render(0);
     started=performance.now()-position*1000;
     playing=true;play.textContent='Ⅱ Pause';get('am-status').textContent='Playing film.';
     handle=requestAnimationFrame(tick);
+  }
+  play.addEventListener('click',()=>{
+    if(playing || pendingStart){stop('Paused.');return;}
+    start();
   });
+  document.querySelectorAll('a[href="#motion"]').forEach(link=>link.addEventListener('click',()=>{
+    if(reduce.matches || playing)return;
+    if(position>=total)render(0);
+    if(!('IntersectionObserver' in window)){start();return;}
+    const rect=theatre.getBoundingClientRect();
+    if(rect.top<window.innerHeight && rect.bottom>0){start();return;}
+    pendingStart=true;
+    play.textContent='Ⅱ Cancel';
+  }));
   restart.addEventListener('click',()=>{stop();render(0);get('am-status').textContent='Film reset.';});
-  range.addEventListener('input',()=>{stop();render(Number(range.value));});
-  chapters.forEach((button,i)=>button.addEventListener('click',()=>{stop();render(scenes[i][0]+(reduce.matches?0:.8));get('am-status').textContent=scenes[i][1];}));
-  document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop('Paused because the page is hidden.');});
-  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{if(playing&&entries.some(e=>!e.isIntersecting))stop('Paused because the film is offscreen.');},{threshold:0}).observe(theatre);
+  range.addEventListener('input',()=>{const target=Number(range.value);stop();render(target);});
+  chapters.forEach((button,i)=>button.addEventListener('click',()=>{stop();render(scenes[i][0]);get('am-status').textContent=scenes[i][1];}));
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&(playing||pendingStart))stop('Paused because the page is hidden.');});
+  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{
+    const visible=entries.some(e=>e.isIntersecting);
+    if(visible && pendingStart)start();
+    else if(!visible && playing)stop('Paused because the film is offscreen.');
+  },{threshold:0}).observe(theatre);
   if(reduce.addEventListener)reduce.addEventListener('change',applyPreference);else if(reduce.addListener)reduce.addListener(applyPreference);
   applyPreference();controls.hidden=false;
 }());
