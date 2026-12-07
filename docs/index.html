@@ -266,6 +266,73 @@
       }
     } catch (_) { /* Storage may be unavailable in private browsing. */ }
   </script>
+
+  <style id="sea-motion-styles">
+    :root { --am-gold:#91692f; --am-ivory:#f6f1e5; }
+    html[data-theme="dark"] { --am-gold:#d7b87d; }
+    .hero h1 { font-family: 'Instrument Serif', Georgia, serif; font-weight:400; letter-spacing:-.045em; }
+    .hero h1 em { font-style:italic; }
+    .am-section { padding:68px 0 42px; }
+    .am-heading { display:grid; grid-template-columns:1fr minmax(0,320px); align-items:end; gap:30px; margin-bottom:22px; }
+    .am-heading p { color:var(--muted); line-height:1.75; margin:0; font-size:14px; }
+    .am-theatre { position:relative; isolation:isolate; overflow:hidden; border-radius:24px; background:#0b1c22; color:#f6f1e5; border:1px solid #536e69; box-shadow:0 24px 70px #081e2436; }
+    .am-topline { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:16px 25px; border-bottom:1px solid #d5c29333; font:600 10px/1.5 'Space Grotesk',sans-serif; letter-spacing:.13em; color:#d5c293; }
+    .am-stage { min-height:340px; position:relative; display:grid; grid-template-columns:1fr 1.05fr; align-items:center; gap:10px; padding:30px 34px; background:radial-gradient(ellipse at 75% 40%,#1b4e4b88,transparent 58%),linear-gradient(125deg,#0b1c22,#102b30); }
+    .am-stage::before { content:""; position:absolute; inset:0; pointer-events:none; background-image:linear-gradient(#78c6b812 1px,transparent 1px),linear-gradient(90deg,#78c6b812 1px,transparent 1px); background-size:34px 34px; mask-image:linear-gradient(90deg,transparent,#000); }
+    .am-copy { position:relative; z-index:1; min-width:0; }
+    .am-kicker { color:#e0bb7e; font:600 11px/1.5 'Space Grotesk',sans-serif; letter-spacing:.16em; text-transform:uppercase; }
+    .am-title { font:400 clamp(38px,5vw,70px)/.98 'Instrument Serif',Georgia,serif; margin:16px 0; letter-spacing:-.02em; color:#f7f0e2; }
+    .am-description { color:#d2e3dd; font-size:15px; line-height:1.65; max-width:32em; margin:0; }
+    .am-visual { position:relative; width:100%; min-width:0; }
+    .am-visual svg { display:block; width:100%; height:auto; overflow:hidden; }
+    .am-gridline { stroke:#537e77; stroke-width:.6; opacity:.5; }
+    .am-ring { fill:none; stroke:#7adac9; stroke-width:1; }
+    .am-wire { fill:none; stroke:#a7dfd2; stroke-width:1; opacity:.55; }
+    .am-label { fill:#e7efe7; font:600 10px 'Space Grotesk',sans-serif; letter-spacing:.08em; }
+    .am-node { fill:#122e33; stroke:#80d2bf; stroke-width:1; }
+    .am-panel { display:none; }
+    .am-panel.is-current { display:block; }
+    .am-controls { padding:18px 25px 22px; background:#0b1c22; border-top:1px solid #d5c29333; }
+    .am-controlrow { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }
+    .am-controls button { border:1px solid #56766e; border-radius:8px; background:#142e32; color:#edf4e9; padding:10px 14px; font:600 12px 'Space Grotesk',sans-serif; min-height:42px; }
+    .am-controls button:hover { border-color:#d6b77c; }
+    .am-controls button:focus-visible, .am-controls input:focus-visible { outline:3px solid #e0bb7e; outline-offset:3px; }
+    .am-controls .am-play { background:#e4c28b; color:#12262a; border-color:#e4c28b; min-width:104px; }
+    .am-time { font:600 12px 'Space Grotesk',sans-serif; color:#c5dcd5; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    .am-range { flex:1 1 130px; min-width:100px; width:100%; accent-color:#e4c28b; height:32px; }
+    .am-chapters { display:grid; grid-template-columns:repeat(6,1fr); gap:6px; margin-top:12px; }
+    .am-chapters button { text-align:left; font-size:11px; line-height:1.3; min-width:0; padding:8px; overflow-wrap:anywhere; }
+    .am-chapters button[aria-current="true"] { border-color:#e4c28b; color:#f9dfae; background:#243c3b; }
+    .am-chapters small { display:block; color:#e0bb7e; font-size:9px; margin-bottom:4px; }
+    .am-note { color:var(--muted); font-size:12px; line-height:1.6; margin:12px 0 0; }
+    .am-theatre[aria-busy="true"] { cursor:progress; }
+    .am-controls[hidden] { display:none; }
+    .scene { background:radial-gradient(circle at 57% 42%,#26645d,transparent 54%),linear-gradient(145deg,#102b30,#0a1a21); border-color:#55756e; color:#f7f0e2; }
+    .scene .scene-top,.scene .scene-foot { color:#d6c18e; }
+    .scene .scene-pill { background:#142e32; color:#edf4e9; border-color:#628c80; box-shadow:0 8px 24px #0005; }
+    .scene .scene-pill .small { color:#e0bb7e; }
+    .scene .sphere { background:radial-gradient(circle at 35% 29%,#d1fff1,#6bc6b4 16%,#235b5a 40%,#112e38 67%,#0a1b22 100%); animation:am-hero-arrive 1.8s cubic-bezier(.15,.7,.2,1) both; }
+    .scene .orbit { border-color:#e0bb7e88; }
+    @keyframes am-hero-arrive { from { opacity:.25; transform:translate(-50%,-46%) scale(.83); } to { opacity:1; transform:translate(-50%,-50%) scale(1); } }
+    .agent-card { transition:transform .22s ease, box-shadow .22s ease,border-color .22s ease; }
+    @media (hover:hover) { .agent-card:hover { transform:translateY(-5px); border-color:var(--am-gold); box-shadow:0 16px 35px #0a272224; } }
+    @media (max-width:767px) {
+      .am-section { padding:50px 0 26px; }
+      .am-heading { grid-template-columns:1fr; gap:10px; }
+      .am-stage { grid-template-columns:1fr; padding:24px 20px; min-height:0; }
+      .am-copy { min-height:172px; }
+      .am-visual { max-width:420px; margin-inline:auto; }
+      .am-topline,.am-controls { padding-inline:15px; }
+      .am-chapters { grid-template-columns:repeat(3,1fr); }
+      .am-title { font-size:clamp(35px,8vw,48px); }
+      .am-description { font-size:14px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      .scene .sphere { animation:none; }
+      .agent-card { transition:none; }
+      .agent-card:hover { transform:none; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -276,6 +343,7 @@
         <span class="brandname">Scientific English<br>Agents <small>The AI Breakfast Club · Educator pilot</small></span>
       </a>
       <nav class="nav-links" id="main-navigation" aria-label="Main navigation">
+        <a href="#motion">Watch the film</a>
         <a href="#start">Start here</a>
         <a href="#agents">Six agents</a>
         <a href="#approach">Approach</a>
@@ -297,6 +365,7 @@
         <p class="hero-subtitle">Six evidence-informed pedagogical agents. Explore scientific communication, reasoning and feedback with Mistral AI. You remain in control.</p>
         <div class="hero-buttons">
           <a class="btn btn-primary" href="https://scientific-english-agents-pilot.streamlit.app" target="_blank" rel="noopener noreferrer">Launch the interactive pilot <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="#motion">Watch the film <span class="arrow" aria-hidden="true">▶</span></a>
           <a class="btn btn-secondary" href="#start">How it works <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
         <div class="hero-tags" aria-label="Pilot features">
@@ -314,6 +383,49 @@
     </section>
 
     <div class="container"><div class="stats" aria-label="Project characteristics"><span><i></i> Higher education</span><span><i></i> Evidence-informed</span><span><i></i> Six specialist roles</span><span><i></i> Human-centred AI</span></div></div>
+
+
+    <section class="container am-section" id="motion" aria-labelledby="am-section-title">
+      <div class="am-heading">
+        <div><div class="eyebrow">The Academic Intelligence Lab</div><h2 class="section-title" id="am-section-title">From knowledge<br><em>to intelligence.</em></h2></div>
+        <p>Discover how six specialist agents support scientific English, competency development and human judgement in an original 45-second visual story.</p>
+      </div>
+      <figure style="margin:0">
+        <div class="am-theatre" id="am-theatre">
+          <div class="am-topline"><span>SEA / ACADEMIC FUTURISM</span><span id="am-chapter-indicator">01 / 06 · THE KNOWLEDGE</span></div>
+          <div class="am-stage">
+            <div class="am-copy">
+              <div class="am-kicker" id="am-kicker">01 / The knowledge</div>
+              <h3 class="am-title" id="am-title">Science begins with a question.</h3>
+              <p class="am-description" id="am-description">Scientific writing demands precise language, critical reasoning and evidence.</p>
+            </div>
+            <div class="am-visual" aria-hidden="true">
+              <svg viewBox="0 0 420 290" xmlns="http://www.w3.org/2000/svg">
+                <defs><radialGradient id="am-halo"><stop offset="0" stop-color="#65cfb9" stop-opacity=".24"/><stop offset="1" stop-color="#65cfb9" stop-opacity="0"/></radialGradient></defs>
+                <circle cx="210" cy="145" r="142" fill="url(#am-halo)"/>
+                <g id="am-particles"><circle cx="252.00" cy="145.00" r="2" fill="#e0bb7e" opacity="0.22"/><circle cx="151.75" cy="180.75" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="220.14" cy="67.58" r="1.15" fill="#78d8c9" opacity="0.42"/><circle cx="303.09" cy="226.35" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="141.07" cy="136.83" r="2" fill="#78d8c9" opacity="0.62"/><circle cx="300.28" cy="106.52" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="172.62" cy="238.17" r="1.15" fill="#e0bb7e" opacity="0.22"/><circle cx="181.88" cy="108.73" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="302.05" cy="167.52" r="2" fill="#78d8c9" opacity="0.42"/><circle cx="85.21" cy="179.51" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="232.04" cy="113.44" r="1.15" fill="#78d8c9" opacity="0.62"/><circle cx="236.64" cy="201.90" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="100.98" cy="102.67" r="2" fill="#e0bb7e" opacity="0.22"/><circle cx="252.00" cy="138.81" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="163.99" cy="188.85" r="1.15" fill="#78d8c9" opacity="0.42"/><circle cx="194.96" cy="67.26" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="327.76" cy="211.49" r="2" fill="#78d8c9" opacity="0.62"/><circle cx="139.06" cy="146.97" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="286.55" cy="93.96" r="1.15" fill="#e0bb7e" opacity="0.22"/><circle cx="203.30" cy="242.05" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="170.28" cy="113.11" r="2" fill="#78d8c9" opacity="0.42"/><circle cx="308.12" cy="153.84" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="98.36" cy="197.04" r="1.15" fill="#78d8c9" opacity="0.62"/><circle cx="221.63" cy="110.36" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="254.75" cy="197.32" r="2" fill="#e0bb7e" opacity="0.22"/><circle cx="89.01" cy="119.14" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="249.94" cy="132.64" r="1.15" fill="#78d8c9" opacity="0.42"/><circle cx="178.73" cy="195.06" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="170.06" cy="70.61" r="2" fill="#78d8c9" opacity="0.62"/><circle cx="347.20" cy="193.31" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="140.38" cy="157.30" r="1.15" fill="#e0bb7e" opacity="0.22"/><circle cx="268.95" cy="83.57" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="234.73" cy="241.41" r="2" fill="#78d8c9" opacity="0.42"/><circle cx="160.19" cy="119.15" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="309.66" cy="139.47" r="1.15" fill="#78d8c9" opacity="0.62"/><circle cx="116.97" cy="212.38" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="210.26" cy="108.82" r="2" fill="#e0bb7e" opacity="0.22"/><circle cx="271.14" cy="190.16" r="1.15" fill="#78d8c9" opacity="0.32"/><circle cx="82.55" cy="137.09" r="1.15" fill="#78d8c9" opacity="0.42"/><circle cx="245.85" cy="126.77" r="1.15" fill="#e0bb7e" opacity="0.52"/><circle cx="195.32" cy="199.05" r="2" fill="#78d8c9" opacity="0.62"/><circle cx="146.62" cy="77.52" r="1.15" fill="#78d8c9" opacity="0.72"/><circle cx="360.45" cy="172.63" r="1.15" fill="#e0bb7e" opacity="0.22"/><circle cx="145.05" cy="167.33" r="1.15" fill="#78d8c9" opacity="0.32"/></g>
+                <g id="am-orbit" opacity=".65"><ellipse class="am-ring" cx="210" cy="145" rx="157" ry="118" stroke-dasharray="2 7"/><ellipse class="am-ring" cx="210" cy="145" rx="165" ry="47" transform="rotate(-32 210 145)"/><ellipse class="am-ring" cx="210" cy="145" rx="165" ry="47" transform="rotate(32 210 145)"/></g>
+                <g class="am-panel is-current" data-am-panel="0">
+                  <g transform="translate(114 53)"><rect x="10" y="12" width="172" height="174" rx="5" fill="#132f34" stroke="#688f86"/><rect width="172" height="174" rx="5" fill="#f3eddf" stroke="#d3bd92"/><path d="M24 24H148 M24 62H148 M24 75H130 M24 88H144 M24 119H148 M24 132H115" stroke="#56716b" stroke-width="2"/><text x="24" y="48" fill="#143a36" font-family="Georgia,serif" font-size="15">Scientific inquiry</text><rect x="24" y="99" width="105" height="12" fill="#d8c38f" opacity=".7"/><circle cx="137" cy="145" r="13" fill="none" stroke="#98743a"/><path d="M128 145h18m-9-9v18" stroke="#98743a"/></g>
+                </g>
+                <g class="am-panel" data-am-panel="1"><circle cx="210" cy="145" r="62" fill="#122f32" stroke="#e0bb7e"/><circle cx="210" cy="145" r="48" class="am-ring" stroke-dasharray="3 5"/><path d="M175 145h70m-35-35v70" stroke="#78d8c9" opacity=".6"/><text x="210" y="149" class="am-label" text-anchor="middle">CONTEXT</text><text x="210" y="232" class="am-label" text-anchor="middle">FIELD · LEVEL · TASK</text></g>
+                <g class="am-panel" data-am-panel="2"><path class="am-wire" d="M210 145 L210.00 40.00"/><circle class="am-node" cx="210.00" cy="40.00" r="23"/><text class="am-label" x="210.00" y="43.00" text-anchor="middle" style="font-size:8px">Writing</text><path class="am-wire" d="M210 145 L324.32 92.50"/><circle class="am-node" cx="324.32" cy="92.50" r="23"/><text class="am-label" x="324.32" y="95.50" text-anchor="middle" style="font-size:8px">Review</text><path class="am-wire" d="M210 145 L324.32 197.50"/><circle class="am-node" cx="324.32" cy="197.50" r="23"/><text class="am-label" x="324.32" y="200.50" text-anchor="middle" style="font-size:8px">Lexicon</text><path class="am-wire" d="M210 145 L210.00 250.00"/><circle class="am-node" cx="210.00" cy="250.00" r="23"/><text class="am-label" x="210.00" y="253.00" text-anchor="middle" style="font-size:8px">Oral</text><path class="am-wire" d="M210 145 L95.68 197.50"/><circle class="am-node" cx="95.68" cy="197.50" r="23"/><text class="am-label" x="95.68" y="200.50" text-anchor="middle" style="font-size:8px">Language</text><path class="am-wire" d="M210 145 L95.68 92.50"/><circle class="am-node" cx="95.68" cy="92.50" r="23"/><text class="am-label" x="95.68" y="95.50" text-anchor="middle" style="font-size:8px">Assessment</text><circle cx="210" cy="145" r="37" fill="#183c3a" stroke="#e0bb7e" stroke-width="1.5"/><text x="210" y="150" fill="#f8ead2" font-family="Georgia,serif" font-size="20" text-anchor="middle">SEA</text></g>
+                <g class="am-panel" data-am-panel="3"><g transform="translate(94 47)"><rect width="232" height="41" rx="5" fill="#15373a" stroke="#78d8c9"/><text x="116" y="25" text-anchor="middle" class="am-label">AGENT SKILLS</text></g><g transform="translate(103 98)"><rect width="214" height="41" rx="5" fill="#15373a" stroke="#78d8c9"/><text x="107" y="25" text-anchor="middle" class="am-label">CONTEXT</text></g><g transform="translate(112 149)"><rect width="196" height="41" rx="5" fill="#15373a" stroke="#78d8c9"/><text x="98" y="25" text-anchor="middle" class="am-label">FEEDBACK PROTOCOL</text></g><g transform="translate(121 200)"><rect width="178" height="41" rx="5" fill="#15373a" stroke="#e0bb7e"/><text x="89" y="25" text-anchor="middle" class="am-label">HUMAN REVIEW</text></g></g>
+                <g class="am-panel" data-am-panel="4"><rect x="48" y="45" width="324" height="200" rx="8" fill="#f3eddf" stroke="#d3bd92"/><text x="66" y="74" fill="#153c37" font-size="11" font-weight="bold">ILLUSTRATIVE FEEDBACK / HEDGING</text><text x="66" y="101" fill="#263832" font-family="Georgia,serif" font-size="14">The results prove our hypothesis.</text><path d="M143 106h37" stroke="#ae744b" stroke-width="2"/><path d="M210 117v21m-5-5 5 5 5-5" fill="none" stroke="#276c60" stroke-width="2"/><rect x="64" y="148" width="292" height="36" rx="4" fill="#d0e7dc"/><text x="72" y="170" fill="#173f36" font-family="Georgia,serif" font-size="13">The results support our hypothesis.</text><text x="66" y="208" fill="#284c42" font-size="11">Avoid overstating the strength of evidence.</text><text x="66" y="228" fill="#284c42" font-size="10">Praise · Problem · Proposal</text></g>
+                <g class="am-panel" data-am-panel="5"><circle cx="210" cy="145" r="93" fill="none" stroke="#d9b477" stroke-dasharray="2 5"/><circle cx="210" cy="145" r="67" fill="#163a3a" stroke="#d9b477" stroke-width="2"/><path d="M210 107v76m-38-38h76m-65-27 54 54m0-54-54 54" stroke="#e0bb7e" stroke-width="2"/><circle cx="210" cy="145" r="15" fill="#f6e2b9"/><text x="210" y="262" class="am-label" text-anchor="middle">HUMAN IN CONTROL</text></g>
+              </svg>
+            </div>
+          </div>
+          <div class="am-controls" id="am-controls" hidden>
+            <div class="am-controlrow"><button class="am-play" type="button" id="am-play">▶ Play film</button><button type="button" id="am-restart" aria-label="Restart film">↺ Restart</button><label for="am-range" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden">Film position in seconds</label><input id="am-range" class="am-range" type="range" min="0" max="45" step="0.1" value="0"><span class="am-time" id="am-time">00:00 / 00:45</span></div>
+            <div class="am-chapters" aria-label="Film chapters"><button type="button" data-am-chapter="0" aria-current="true"><small>01</small>Knowledge</button><button type="button" data-am-chapter="1" aria-current="false"><small>02</small>Context</button><button type="button" data-am-chapter="2" aria-current="false"><small>03</small>Six agents</button><button type="button" data-am-chapter="3" aria-current="false"><small>04</small>Architecture</button><button type="button" data-am-chapter="4" aria-current="false"><small>05</small>Feedback</button><button type="button" data-am-chapter="5" aria-current="false"><small>06</small>Human expertise</button></div>
+            <div id="am-status" style="position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden" role="status"></div>
+          </div>
+        </div>
+        <figcaption class="am-note">Original browser-based motion graphic · silent, on-demand playback · illustrative educational workflow, not a live representation of model reasoning. The complete project explanation is also available below.</figcaption>
+        <noscript><p class="am-note">The film requires JavaScript. The project explanation and application links remain available below.</p></noscript>
+      </figure>
+    </section>
 
     <section class="container section" id="start" aria-labelledby="start-title">
       <div class="section-head">
@@ -455,5 +567,99 @@
       document.getElementById('year').textContent = String(new Date().getFullYear());
     }());
   </script>
+
+<script id="sea-motion-script">
+(function () {
+  'use strict';
+  const scenes = Object.freeze([
+    [0,'The knowledge','Science begins with a question.','Scientific writing demands precise language, critical reasoning and evidence.'],
+    [7,'The context','Every discipline has a language.','The task, scientific field and CEFR level provide the context for relevant pedagogical support.'],
+    [14,'The six agents','Six perspectives. One purpose.','Writing, critical review, vocabulary, oral communication, language and assessment work towards scientific communication.'],
+    [22,'Engineered support','Expertise, structured.','Specialist agent instructions, contextualisation and feedback protocols support a more consistent learning experience.'],
+    [30,'Pedagogical feedback','From a claim to a better claim.','Formative feedback identifies strengths, explains a problem and proposes a revision strategy.'],
+    [39,'Human expertise','Human expertise. Augmented.','The learner owns the work. The educator retains professional judgement.']
+  ]);
+  const total=45, fps=30, frameCount=total*fps;
+  const get=id=>document.getElementById(id);
+  const theatre=get('am-theatre'), controls=get('am-controls'), play=get('am-play'), range=get('am-range'), restart=get('am-restart');
+  if(!theatre || !controls || !play || !range || !restart || !window.requestAnimationFrame) return;
+  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)');
+  const panels=Array.from(theatre.querySelectorAll('[data-am-panel]'));
+  const chapters=Array.from(theatre.querySelectorAll('[data-am-chapter]'));
+  const particles=get('am-particles'), orbit=get('am-orbit'), copy=theatre.querySelector('.am-copy');
+  let position=0, playing=false, handle=0, started=0, previous=-1, lastChapter=-1;
+  const format=s=>'00:'+String(Math.floor(s)).padStart(2,'0');
+  function render(seconds) {
+    position=Math.max(0,Math.min(total,seconds));
+    const frame=Math.min(frameCount-1,Math.floor(position*fps));
+    const t=frame/fps;
+    let chapter=0;
+    for(let i=1;i<scenes.length;i++) if(t>=scenes[i][0]) chapter=i;
+    const scene=scenes[chapter];
+    if(chapter!==lastChapter){
+      const label=String(chapter+1).padStart(2,'0')+' / '+scene[1];
+      get('am-kicker').textContent=label;
+      get('am-title').textContent=scene[2];
+      get('am-description').textContent=scene[3];
+      get('am-chapter-indicator').textContent=String(chapter+1).padStart(2,'0')+' / 06 · '+scene[1].toUpperCase();
+      panels.forEach((p,i)=>p.classList.toggle('is-current',i===chapter));
+      chapters.forEach((p,i)=>p.setAttribute('aria-current',String(i===chapter)));
+      lastChapter=chapter;
+    }
+    if(!reduce.matches){
+      const phase=Math.min(1,Math.max(0,(t-scene[0])/.8));
+      const smooth=phase*phase*(3-2*phase);
+      particles.setAttribute('transform','rotate('+(t*3).toFixed(2)+' 210 145)');
+      orbit.setAttribute('transform','rotate('+(-t*1.7).toFixed(2)+' 210 145)');
+      copy.style.opacity=String(.72+.28*smooth);
+      copy.style.transform='translateY('+((1-smooth)*8).toFixed(2)+'px)';
+      panels[chapter].style.opacity=String(.45+.55*smooth);
+    }else{
+      particles.removeAttribute('transform'); orbit.removeAttribute('transform');
+      copy.style.opacity='1'; copy.style.transform='none'; panels.forEach(p=>p.style.opacity='1');
+    }
+    range.value=String(position);
+    range.setAttribute('aria-valuetext',format(position)+' of 45 seconds');
+    get('am-time').textContent=format(position)+' / 00:45';
+    previous=frame;
+  }
+  function stop(message){
+    playing=false;
+    if(handle) cancelAnimationFrame(handle);
+    handle=0;
+    play.textContent=position>=total?'▶ Replay film':'▶ Play film';
+    if(message) get('am-status').textContent=message;
+  }
+  function tick(now){
+    if(!playing)return;
+    const seconds=Math.min(total,(now-started)/1000);
+    if(Math.floor(seconds*fps)!==previous || seconds>=total)render(seconds);
+    if(seconds>=total){stop('Film complete.');return;}
+    handle=requestAnimationFrame(tick);
+  }
+  function applyPreference(){
+    stop();
+    render(position);
+    play.disabled=reduce.matches;
+    play.textContent=reduce.matches?'Motion off':'▶ Play film';
+    play.title=reduce.matches?'Reduced motion is enabled. Use the chapter buttons or slider.':'';
+  }
+  play.addEventListener('click',()=>{
+    if(playing){stop('Paused.');return;}
+    if(reduce.matches)return;
+    if(position>=total)render(0);
+    started=performance.now()-position*1000;
+    playing=true;play.textContent='Ⅱ Pause';get('am-status').textContent='Playing film.';
+    handle=requestAnimationFrame(tick);
+  });
+  restart.addEventListener('click',()=>{stop();render(0);get('am-status').textContent='Film reset.';});
+  range.addEventListener('input',()=>{stop();render(Number(range.value));});
+  chapters.forEach((button,i)=>button.addEventListener('click',()=>{stop();render(scenes[i][0]+(reduce.matches?0:.8));get('am-status').textContent=scenes[i][1];}));
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)stop('Paused because the page is hidden.');});
+  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{if(playing&&entries.some(e=>!e.isIntersecting))stop('Paused because the film is offscreen.');},{threshold:0}).observe(theatre);
+  if(reduce.addEventListener)reduce.addEventListener('change',applyPreference);else if(reduce.addListener)reduce.addListener(applyPreference);
+  applyPreference();controls.hidden=false;
+}());
+</script>
 </body>
 </html>
