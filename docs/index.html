@@ -378,6 +378,29 @@
 @media(max-width:600px){.hero h1{font-size:clamp(44px,12vw,65px)}.scene.sea-cinematic{padding:42px 2px 45px;aspect-ratio:auto}.sea-cinematic .scene-top{font-size:8px;left:12px;right:12px;top:12px}.sea-cinematic-caption{left:12px;right:12px;bottom:9px;font-size:8px}.sea-motion-toggle{min-height:36px}}
 @media(prefers-reduced-motion:reduce){.sea-cinematic *{animation:none!important;transition:none!important}}
 </style>
+<style id="sea-scroll-cinematic-css">
+.sea-scroll-story{padding:80px 0 55px;scroll-margin-top:24px}
+.sea-story-intro{display:grid;grid-template-columns:1fr minmax(0,320px);gap:30px;align-items:end;margin-bottom:32px}.sea-story-intro p{color:var(--muted);font-size:14px;line-height:1.75}
+.sea-story-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr);gap:clamp(24px,5vw,70px);align-items:start}
+.sea-story-sticky{position:sticky;top:24px;min-width:0}
+.sea-story-stage{background:radial-gradient(ellipse at 50% 45%,#1d4b52,#0a1c27 75%);border:1px solid #678780;border-radius:20px;box-shadow:0 25px 65px #071f3430;overflow:hidden;padding:18px 20px;color:#ebf4ef}
+.sea-story-top,.sea-story-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;font:650 10px/1.3 'Space Grotesk',sans-serif;letter-spacing:.1em;color:#bedbd4}
+.sea-story-stage svg{display:block;width:100%;height:auto;max-height:min(56vh,480px)}
+.sea-story-layer{opacity:0;transform-origin:320px 230px;transform-box:view-box}
+#sea-story-paper{opacity:1}
+.sea-story-progress{height:3px;flex:1;background:#48636b;border-radius:3px;overflow:hidden}.sea-story-progress span{display:block;height:100%;width:0;background:#e0bb7e}
+#sea-story-pause{border:1px solid #739492;background:#142e38;color:#e5f4ed;border-radius:5px;font:600 11px/1.3 'DM Sans',sans-serif;padding:7px;min-height:44px;cursor:pointer}
+.sea-story-jumps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-top:12px}
+.sea-story-jumps a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:5px 3px;border:1px solid #45656a;border-radius:6px;color:#d4e4df;font:650 11px/1.3 'Space Grotesk',sans-serif;text-decoration:none}
+.sea-story-jumps a[aria-current=step]{border-color:#e0bb7e;color:#ffe1ad;background:#ffffff0b}
+.sea-story-chapter{min-height:58vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;border-top:1px solid var(--edge);padding:2rem 0;scroll-margin-top:30px}
+.sea-story-chapter h3{font:400 clamp(30px,3.8vw,52px)/1.07 'Instrument Serif',Georgia,serif;letter-spacing:-.02em;color:var(--ink);margin:14px 0}
+.sea-story-chapter>p:not(.eyebrow){color:var(--text);max-width:40ch;line-height:1.75;font-size:16px}
+.sea-story-chapter .btn{margin-top:12px}
+@media(max-width:850px){.sea-scroll-story{padding:48px 0 32px}.sea-story-intro{grid-template-columns:1fr;gap:8px}.sea-story-layout{display:block}.sea-story-sticky{top:8px;z-index:6}.sea-story-stage{padding:10px 12px;border-radius:12px}.sea-story-stage svg{max-height:27vh}.sea-story-chapter{min-height:55vh;justify-content:flex-end;scroll-margin-top:42vh}.sea-story-top{font-size:9px}.sea-story-jumps{margin-top:6px}.sea-story-jumps a{font-size:10px}}
+@media(max-height:550px){.sea-story-sticky{position:relative;top:auto}.sea-story-chapter{min-height:0;scroll-margin-top:0}}
+@media(prefers-reduced-motion:reduce){.sea-story-sticky{position:relative;top:auto}.sea-story-chapter{min-height:0;scroll-margin-top:0}}
+</style>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -412,7 +435,7 @@
         <div class="hero-buttons">
           <a class="btn btn-primary" href="#workspace">Launch the workspace <span class="arrow" aria-hidden="true">→</span></a>
           <a class="btn btn-secondary" href="#motion">Watch the film <span class="arrow" aria-hidden="true">▶</span></a>
-          <a class="btn btn-secondary" href="#start">How it works <span class="arrow" aria-hidden="true">↓</span></a>
+          <a class="btn btn-secondary" href="#sea-scroll-story">Scroll the story <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
         <div class="hero-tags" aria-label="Pilot features">
           <span class="tag">SIX AGENTS</span><span class="tag">B1–C2</span><span class="tag">MISTRAL</span><span class="tag">FORMATIVE FIRST</span>
@@ -428,6 +451,31 @@
 
     <div class="container"><div class="stats" aria-label="Project characteristics"><span><i></i> Higher education</span><span><i></i> Evidence-informed</span><span><i></i> Six specialist roles</span><span><i></i> Human-centred AI</span></div></div>
 
+
+<section class="container sea-scroll-story" id="sea-scroll-story" aria-labelledby="sea-story-title">
+<div class="sea-story-intro"><div><div class="eyebrow">A cinematic journey / 01–04</div><h2 class="section-title" id="sea-story-title">From a scientific claim<br><em>to human understanding.</em></h2></div><div><p>Scroll to unfold the learning process. This conceptual animation explains the pedagogy, not the hidden reasoning of an AI model.</p><a class="minor-link" href="#workspace">Skip to the workspace →</a></div></div>
+<div class="sea-story-layout">
+<div class="sea-story-sticky">
+<div class="sea-story-stage" id="sea-story-stage" data-chapter="0">
+<div class="sea-story-top"><span>SEA / LEARNING ARCHITECTURE</span><span id="sea-story-counter">01 / 04</span></div>
+<svg viewBox="0 0 640 460" role="img" aria-labelledby="sea-story-svg-title"><title id="sea-story-svg-title">Conceptual layers of scientific writing, context, agent support and learner revision</title>
+<defs><radialGradient id="sea-story-glow"><stop stop-color="#6bd6c2" stop-opacity=".25"/><stop offset="1" stop-color="#6bd6c2" stop-opacity="0"/></radialGradient><linearGradient id="sea-story-sheet" x2="1" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#c1d9d3"/></linearGradient><linearGradient id="sea-story-edge"><stop stop-color="#b9e8dc"/><stop offset="1" stop-color="#d8ae73"/></linearGradient></defs>
+<circle cx="320" cy="230" r="220" fill="url(#sea-story-glow)"/>
+<g id="sea-story-orbits" fill="none" stroke="#75a9a7" opacity=".34"><ellipse cx="320" cy="230" rx="265" ry="155" transform="rotate(-18 320 230)"/><ellipse cx="320" cy="230" rx="220" ry="188" stroke-dasharray="2 12"/><path d="M30 230H610M320 16V444" stroke-dasharray="4 9"/></g>
+<g id="sea-story-paper" class="sea-story-layer"><g transform="translate(217 78) rotate(-8 103 150)"><rect x="18" y="22" width="206" height="300" rx="5" fill="#030e15" opacity=".6"/><rect x="8" y="10" width="206" height="300" rx="5" fill="#8caeaa"/><rect width="206" height="300" rx="5" fill="url(#sea-story-sheet)" stroke="#ffedc5"/><text x="20" y="32" fill="#173541" font-family="Georgia" font-size="17">Scientific inquiry</text><text x="20" y="49" fill="#47645f" font-size="9" letter-spacing="2">ABSTRACT / EXCERPT</text><path d="M20 64H185" stroke="#1b6c66" stroke-width="2"/><g stroke="#809c95" stroke-width="2.5"><path d="M20 83H185M20 94H175M20 105H185M20 116H155M20 145H185M20 156H165M20 167H178M20 178H128M20 260H185M20 271H167M20 282H180"/></g><rect x="17" y="127" width="172" height="9" rx="2" fill="#d9b677" opacity=".65"/><g fill="#367e74"><rect x="32" y="222" width="26" height="24"/><rect x="69" y="212" width="26" height="34"/><rect x="106" y="195" width="26" height="51"/><rect x="143" y="205" width="26" height="41"/></g></g></g>
+<g id="sea-story-context" class="sea-story-layer">
+<g transform="translate(135 112)"><rect x="-76" y="-25" width="152" height="50" rx="9" fill="#173541" stroke="url(#sea-story-edge)"/><text text-anchor="middle" y="4" fill="#e9e9d8" font-size="13" font-family="monospace">TASK</text></g><g transform="translate(505 112)"><rect x="-76" y="-25" width="152" height="50" rx="9" fill="#173541" stroke="url(#sea-story-edge)"/><text text-anchor="middle" y="4" fill="#e9e9d8" font-size="13" font-family="monospace">DISCIPLINE</text></g><g transform="translate(320 389)"><rect x="-76" y="-25" width="152" height="50" rx="9" fill="#173541" stroke="url(#sea-story-edge)"/><text text-anchor="middle" y="4" fill="#e9e9d8" font-size="13" font-family="monospace">CEFR LEVEL</text></g>
+<g stroke="#d8ae73" stroke-width="1.5" fill="none" opacity=".8"><path d="M211 112L270 175M429 112L370 175M320 364V288"/></g></g>
+<g id="sea-story-agents" class="sea-story-layer">
+<g fill="none" stroke="#7ab5ac" stroke-width="1.5"><path d="M320 230L320 55"/><path d="M320 230L500 135"/><path d="M320 230L500 325"/><path d="M320 230L320 405"/><path d="M320 230L140 325"/><path d="M320 230L140 135"/></g>
+<g transform="translate(320 55)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">01</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">WRITE</text></g><g transform="translate(500 135)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">02</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">REVIEW</text></g><g transform="translate(500 325)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">03</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">LEXIS</text></g><g transform="translate(320 405)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">04</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">PRESENT</text></g><g transform="translate(140 325)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">05</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">LANGUAGE</text></g><g transform="translate(140 135)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">06</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">ASSESS</text></g>
+<circle cx="320" cy="230" r="65" fill="#183c42" stroke="#e0bb7e" stroke-width="2"/><text x="320" y="237" text-anchor="middle" fill="#f3e8cc" font-family="Georgia" font-size="28">SEA</text></g>
+<g id="sea-story-feedback" class="sea-story-layer"><g transform="translate(70 85)"><rect x="12" y="13" width="500" height="290" rx="12" fill="#000" opacity=".4"/><rect width="500" height="290" rx="12" fill="#102c36" stroke="#789b96"/><text x="25" y="32" fill="#e0bb7e" font-size="12" font-family="monospace">ILLUSTRATIVE FEEDBACK / HEDGING</text><text x="25" y="70" fill="#f4eee2" font-family="Georgia" font-size="20">The results prove our hypothesis.</text><path d="M115 76H166" stroke="#e0bb7e" stroke-width="2"/><path d="M250 88V118m-6-6 6 6 6-6" fill="none" stroke="#a6e2d4" stroke-width="2"/><rect x="25" y="130" width="450" height="50" rx="6" fill="#a6e2d4"/><text x="40" y="161" fill="#102c36" font-family="Georgia" font-size="20">The results support our hypothesis.</text><text x="25" y="208" fill="#d9e8e4" font-size="14">What evidence justifies this wording?</text><path d="M25 226H475" stroke="#557a7d"/><text x="25" y="253" fill="#e0bb7e" font-size="12" font-family="monospace">LEARNER REVISION / HUMAN JUDGEMENT</text></g></g>
+</svg>
+<div class="sea-story-bottom"><div class="sea-story-progress" aria-hidden="true"><span id="sea-story-progress"></span></div><button id="sea-story-pause" type="button" aria-pressed="false" hidden>Pause scroll animation</button></div>
+<div class="sea-story-jumps" aria-label="Story chapters"><a href="#sea-story-step-1" data-sea-story-jump="0" aria-current="step">01 Question</a><a href="#sea-story-step-2" data-sea-story-jump="1">02 Context</a><a href="#sea-story-step-3" data-sea-story-jump="2">03 Agents</a><a href="#sea-story-step-4" data-sea-story-jump="3">04 Revision</a></div></div></div>
+<div class="sea-story-chapters"><article class="sea-story-chapter" id="sea-story-step-1" data-sea-story-step="0"><p class="eyebrow">01 / THE QUESTION</p><h3>Science begins with a claim.</h3><p>An abstract is not just a collection of sentences. Scientific communication demands a connection between claims, methods and evidence.</p></article><article class="sea-story-chapter" id="sea-story-step-2" data-sea-story-step="1"><p class="eyebrow">02 / THE CONTEXT</p><h3>Context shapes the feedback.</h3><p>The scientific discipline, learner level and specific task determine which guidance is relevant.</p></article><article class="sea-story-chapter" id="sea-story-step-3" data-sea-story-step="2"><p class="eyebrow">03 / THE AGENTS</p><h3>Six perspectives, one learning process.</h3><p>Writing, critical review, vocabulary, oral communication, grammar and assessment support distinct aspects of scientific English.</p></article><article class="sea-story-chapter" id="sea-story-step-4" data-sea-story-step="3"><p class="eyebrow">04 / THE REVISION</p><h3>The learner owns the work.</h3><p>Formative feedback prompts a justified revision. It does not replace the student’s reasoning or the educator’s judgment.</p><a class="btn btn-primary" href="#workspace">Explore the workspace →</a></article></div>
+</div></section>
 
     <section class="container am-section" id="motion" aria-labelledby="am-section-title">
       <div class="am-heading">
@@ -819,6 +867,20 @@ sync();
 </script>
 <script id="sea-cinematic-script">
 (()=>{"use strict";const art=document.getElementById("sea-cinematic-hero"),button=document.getElementById("sea-cinematic-toggle");if(!art||!button)return;const reduced=matchMedia("(prefers-reduced-motion: reduce)");function pause(v){art.toggleAttribute("data-paused",v);button.setAttribute("aria-pressed",String(v));button.textContent=v?"Resume motion":"Pause motion";}if(!reduced.matches){button.hidden=false;pause(false);}button.addEventListener("click",()=>pause(button.getAttribute("aria-pressed")!=="true"));reduced.addEventListener?.("change",e=>{button.hidden=e.matches;pause(e.matches);});})();
+</script>
+<script id="sea-scroll-cinematic-script">
+(()=>{"use strict";
+const stage=document.getElementById("sea-story-stage"), steps=[...document.querySelectorAll("[data-sea-story-step]")], jumps=[...document.querySelectorAll("[data-sea-story-jump]")], button=document.getElementById("sea-story-pause");
+if(!stage||!button||steps.length!==4)return;
+const get=id=>document.getElementById(id), paper=get("sea-story-paper"),context=get("sea-story-context"),agents=get("sea-story-agents"),feedback=get("sea-story-feedback"),orbits=get("sea-story-orbits"),reduce=matchMedia("(prefers-reduced-motion: reduce)");
+let paused=reduce.matches,queued=false,active=-1;const clamp=v=>Math.max(0,Math.min(1,v)),smooth=v=>{v=clamp(v);return v*v*(3-2*v);},mix=(a,b,t)=>a+(b-a)*t;
+const keys=[[1,0,0,0,1],[.85,1,0,0,.62],[0,0,1,0,1],[0,0,0,1,1]];
+function paint(value){const p=Math.max(0,Math.min(3,value)),i=Math.min(2,Math.floor(p)),t=smooth(p-i),k=keys[i].map((v,n)=>mix(v,keys[i+1][n],t));paper.style.opacity=k[0];context.style.opacity=k[1];agents.style.opacity=k[2];feedback.style.opacity=k[3];paper.style.transform="scale("+k[4]+") rotate("+(-6*Math.sin(p*Math.PI/3))+"deg)";context.style.transform="scale("+mix(.92,1,k[1])+")";agents.style.transform="scale("+mix(.75,1,k[2])+")";feedback.style.transform="scale("+mix(.9,1,k[3])+")";orbits.style.transformOrigin="320px 230px";orbits.style.transform="rotate("+(p*12)+"deg)";get("sea-story-progress").style.width=(p/3*100)+"%";const n=Math.round(p);if(active!==n){active=n;stage.dataset.chapter=String(n);get("sea-story-counter").textContent="0"+(n+1)+" / 04";jumps.forEach((a,j)=>{if(j===n)a.setAttribute("aria-current","step");else a.removeAttribute("aria-current");});}}
+function render(){queued=false;if(paused)return;const y=innerHeight*.66,centres=steps.map(s=>{const r=s.getBoundingClientRect();return r.top+r.height*.5;});let p=0;for(let i=0;i<3;i++){if(y>=centres[i])p=i+clamp((y-centres[i])/Math.max(1,centres[i+1]-centres[i]));}if(y>=centres[3])p=3;paint(p);}
+function schedule(){if(!queued&&!paused){queued=true;requestAnimationFrame(render);}}
+function setPaused(v){paused=v;button.setAttribute("aria-pressed",String(v));button.textContent=v?"Resume scroll animation":"Pause scroll animation";if(!v)schedule();}
+button.hidden=false;setPaused(paused);button.addEventListener("click",()=>setPaused(!paused));jumps.forEach((a,i)=>a.addEventListener("click",()=>{paint(i);}));addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});reduce.addEventListener?.("change",e=>setPaused(e.matches));paint(0);schedule();
+})();
 </script>
 </body>
 </html>
