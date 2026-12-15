@@ -419,6 +419,16 @@
 .sea-v4-control select:focus-visible{outline:3px solid #e0bb7e;outline-offset:3px}
 .sea-v4-control .sea-v3-label{margin:0}
 </style>
+<style id="sea-v5-style">
+.sea-v3-render[data-renderer="sequence"] #sea-v5-sequence{display:block}
+.sea-v3-render[data-renderer="sequence"] #sea-cinematic-canvas{display:none}
+.sea-v3-render[data-renderer="sequence"] svg{position:absolute;width:1px!important;height:1px!important;clip-path:inset(50%);overflow:hidden}
+.sea-v3-render[data-renderer="webgl"] #sea-v5-sequence{display:none}
+.sea-v5-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:7px 0 10px;color:#c0d8d1;font:600 10px/1.35 'Space Grotesk',sans-serif}
+#sea-v5-prepare{min-height:44px;background:#142e38;color:#edf4e9;border:1px solid #739492;border-radius:6px;padding:6px 9px;font:600 12px/1.3 'DM Sans',sans-serif;cursor:pointer}
+#sea-v5-prepare:disabled{opacity:.6;cursor:default}
+#sea-v5-prepare:focus-visible{outline:3px solid #e0bb7e;outline-offset:3px}
+</style>
 </head>
 <body>
   <a class="skip" href="#content">Skip to content</a>
@@ -476,7 +486,7 @@
 <div class="sea-story-sticky">
 <div class="sea-story-stage" id="sea-story-stage" data-chapter="0">
 <div class="sea-story-top"><span>SEA / LEARNING ARCHITECTURE</span><span id="sea-story-counter">01 / 04</span></div>
-<div class="sea-v3-render" id="sea-v3-render"><canvas id="sea-cinematic-canvas" width="480" height="345" aria-hidden="true"></canvas><svg viewBox="0 0 640 460" role="img" aria-labelledby="sea-story-svg-title"><title id="sea-story-svg-title">Conceptual layers of scientific writing, context, agent support and learner revision</title>
+<div class="sea-v3-render" id="sea-v3-render"><canvas id="sea-cinematic-canvas" width="480" height="345" aria-hidden="true"></canvas><canvas id="sea-v5-sequence" width="480" height="345" aria-hidden="true"></canvas><svg viewBox="0 0 640 460" role="img" aria-labelledby="sea-story-svg-title"><title id="sea-story-svg-title">Conceptual layers of scientific writing, context, agent support and learner revision</title>
 <defs><radialGradient id="sea-story-glow"><stop stop-color="#6bd6c2" stop-opacity=".25"/><stop offset="1" stop-color="#6bd6c2" stop-opacity="0"/></radialGradient><linearGradient id="sea-story-sheet" x2="1" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#c1d9d3"/></linearGradient><linearGradient id="sea-story-edge"><stop stop-color="#b9e8dc"/><stop offset="1" stop-color="#d8ae73"/></linearGradient></defs>
 <circle cx="320" cy="230" r="220" fill="url(#sea-story-glow)"/>
 <g id="sea-story-orbits" fill="none" stroke="#75a9a7" opacity=".34"><ellipse cx="320" cy="230" rx="265" ry="155" transform="rotate(-18 320 230)"/><ellipse cx="320" cy="230" rx="220" ry="188" stroke-dasharray="2 12"/><path d="M30 230H610M320 16V444" stroke-dasharray="4 9"/></g>
@@ -489,8 +499,8 @@
 <g transform="translate(320 55)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">01</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">WRITE</text></g><g transform="translate(500 135)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">02</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">REVIEW</text></g><g transform="translate(500 325)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">03</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">LEXIS</text></g><g transform="translate(320 405)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">04</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">PRESENT</text></g><g transform="translate(140 325)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">05</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">LANGUAGE</text></g><g transform="translate(140 135)"><circle r="39" fill="#12323c" stroke="#9be2d5" stroke-width="1.5"/><circle r="31" fill="none" stroke="#d8ae73" stroke-opacity=".6"/><text text-anchor="middle" y="-3" fill="#e0bb7e" font-size="17" font-family="Georgia">06</text><text text-anchor="middle" y="12" fill="#e9f4f1" font-size="10" font-family="monospace">ASSESS</text></g>
 <circle cx="320" cy="230" r="65" fill="#183c42" stroke="#e0bb7e" stroke-width="2"/><text x="320" y="237" text-anchor="middle" fill="#f3e8cc" font-family="Georgia" font-size="28">SEA</text></g>
 <g id="sea-story-feedback" class="sea-story-layer"><g transform="translate(70 85)"><rect x="12" y="13" width="500" height="290" rx="12" fill="#000" opacity=".4"/><rect width="500" height="290" rx="12" fill="#102c36" stroke="#789b96"/><text x="25" y="32" fill="#e0bb7e" font-size="12" font-family="monospace">ILLUSTRATIVE FEEDBACK / HEDGING</text><text x="25" y="70" fill="#f4eee2" font-family="Georgia" font-size="20">The results prove our hypothesis.</text><path d="M115 76H166" stroke="#e0bb7e" stroke-width="2"/><path d="M250 88V118m-6-6 6 6 6-6" fill="none" stroke="#a6e2d4" stroke-width="2"/><rect x="25" y="130" width="450" height="50" rx="6" fill="#a6e2d4"/><text x="40" y="161" fill="#102c36" font-family="Georgia" font-size="20">The results support our hypothesis.</text><text x="25" y="208" fill="#d9e8e4" font-size="14">What evidence justifies this wording?</text><path d="M25 226H475" stroke="#557a7d"/><text x="25" y="253" fill="#e0bb7e" font-size="12" font-family="monospace">LEARNER REVISION / HUMAN JUDGEMENT</text></g></g>
-</svg></div><div class="sea-v4-control"><span class="sea-v3-label" id="sea-v3-render-label">SCHEMATIC MODE / VECTOR FALLBACK</span><label for="sea-v4-mode">Render quality <select id="sea-v4-mode"><option value="auto" selected>Auto</option><option value="cinema">Cinematic 3D</option><option value="light">Lightweight 3D</option><option value="vector">Vector / low power</option></select></label></div>
-<div class="sea-story-bottom"><div class="sea-story-progress" aria-hidden="true"><span id="sea-story-progress"></span></div><button id="sea-story-pause" type="button" aria-pressed="false" hidden>Pause scroll animation</button></div>
+</svg></div><div class="sea-v4-control"><span class="sea-v3-label" id="sea-v3-render-label">SCHEMATIC MODE / VECTOR FALLBACK</span><label for="sea-v4-mode">Render quality <select id="sea-v4-mode"><option value="sequence" selected>Image sequence</option><option value="auto">Auto 3D</option><option value="cinema">Cinematic 3D</option><option value="light">Lightweight 3D</option><option value="vector">Vector / low power</option></select></label></div>
+<div class="sea-v5-controls"><button type="button" id="sea-v5-prepare" disabled>Prepare frames</button><span id="sea-v5-status" role="status">Frames are generated locally as you scroll.</span></div><div class="sea-story-bottom"><div class="sea-story-progress" aria-hidden="true"><span id="sea-story-progress"></span></div><button id="sea-story-pause" type="button" aria-pressed="false" hidden>Pause scroll animation</button></div>
 <div class="sea-story-jumps" aria-label="Story chapters"><a href="#sea-story-step-1" data-sea-story-jump="0" aria-current="step">01 Question</a><a href="#sea-story-step-2" data-sea-story-jump="1">02 Context</a><a href="#sea-story-step-3" data-sea-story-jump="2">03 Agents</a><a href="#sea-story-step-4" data-sea-story-jump="3">04 Revision</a></div></div></div>
 <div class="sea-story-chapters"><article class="sea-story-chapter" id="sea-story-step-1" data-sea-story-step="0"><p class="eyebrow">01 / THE QUESTION</p><h3>Science begins with a claim.</h3><p>An abstract is not just a collection of sentences. Scientific communication demands a connection between claims, methods and evidence.</p></article><article class="sea-story-chapter" id="sea-story-step-2" data-sea-story-step="1"><p class="eyebrow">02 / THE CONTEXT</p><h3>Context shapes the feedback.</h3><p>The scientific discipline, learner level and specific task determine which guidance is relevant.</p></article><article class="sea-story-chapter" id="sea-story-step-3" data-sea-story-step="2"><p class="eyebrow">03 / THE AGENTS</p><h3>Six perspectives, one learning process.</h3><p>Writing, critical review, vocabulary, oral communication, grammar and assessment support distinct aspects of scientific English.</p></article><article class="sea-story-chapter" id="sea-story-step-4" data-sea-story-step="3"><p class="eyebrow">04 / THE REVISION</p><h3>The learner owns the work.</h3><p>Formative feedback prompts a justified revision. It does not replace the student’s reasoning or the educator’s judgment.</p><a class="btn btn-primary" href="#workspace">Explore the workspace →</a></article></div>
 </div></section>
@@ -900,14 +910,30 @@ function setPaused(v){paused=v;button.setAttribute("aria-pressed",String(v));but
 button.hidden=false;setPaused(paused);button.addEventListener("click",()=>setPaused(!paused));jumps.forEach((a,i)=>a.addEventListener("click",()=>{paint(i);}));addEventListener("scroll",schedule,{passive:true});addEventListener("resize",schedule,{passive:true});reduce.addEventListener?.("change",e=>setPaused(e.matches));paint(0);schedule();
 })();
 </script>
-<script id="sea-v4-webgl-script">
+<script id="sea-v5-webgl-script">
 (()=>{"use strict";
 const host=document.getElementById("sea-v3-render"),canvas=document.getElementById("sea-cinematic-canvas"),label=document.getElementById("sea-v3-render-label"),choice=document.getElementById("sea-v4-mode"),meter=document.getElementById("sea-story-progress");
-if(!host||!canvas||!label||!choice||!meter)return;
+const screen=document.getElementById("sea-v5-sequence"),prepare=document.getElementById("sea-v5-prepare"),status=document.getElementById("sea-v5-status");
+if(!host||!canvas||!label||!choice||!meter||!screen||!prepare||!status)return;
+const screen2d=screen.getContext("2d",{alpha:false});
+const cache=new Map();
+let width=0,height=0,frameCount=37,warming=false,warmTimer=0,shown=-1;
 const reduced=matchMedia("(prefers-reduced-motion: reduce)");
 let gl,program,post,buffer,atlas,framebuffer,target,ready=false,queued=false,visible=false,initialising=false,failed=false,last=-1,detail=1;
-function fallback(message){host.removeAttribute("data-renderer");label.textContent=message||"SCHEMATIC MODE / VECTOR FALLBACK";}
-function activate(){host.setAttribute("data-renderer","webgl");label.textContent=detail>.5?"CINEMATIC 3D / TEXTURED MATERIALS":"CINEMATIC 3D / LIGHTWEIGHT MODE";}
+function stopWarm(){warming=false;if(warmTimer)clearTimeout(warmTimer);warmTimer=0;prepare.textContent="Prepare frames";}
+function fallback(message){stopWarm();host.removeAttribute("data-renderer");label.textContent=message||"SCHEMATIC MODE / VECTOR FALLBACK";prepare.disabled=true;status.textContent="";}
+function sequenceMode(){return choice.value==="sequence"&&!!screen2d;}
+function report(){
+ prepare.disabled=!ready||!sequenceMode()||reduced.matches;
+ if(!sequenceMode()){status.textContent="";return;}
+ status.textContent=String(cache.size)+" / "+frameCount+" frames cached"+(warming?" · preparing":"");
+ prepare.textContent=warming?"Stop preparing":cache.size===frameCount?"Sequence ready":"Prepare frames";
+ if(cache.size===frameCount)prepare.disabled=true;
+}
+function activate(){const sequence=sequenceMode();host.setAttribute("data-renderer",sequence?"sequence":"webgl");label.textContent=sequence?"FRAME SEQUENCE / LOCAL 3D RENDERS":detail>.5?"CINEMATIC 3D / TEXTURED MATERIALS":"CINEMATIC 3D / LIGHTWEIGHT MODE";report();}
+function resetFrames(){for(const frame of cache.values()){frame.width=0;frame.height=0;}cache.clear();shown=-1;last=-1;}
+function frameAt(p){return Math.max(0,Math.min(frameCount-1,Math.round(p*(frameCount-1)/3)));}
+function framePosition(i){return 3*i/(frameCount-1);}
 function makeAtlas(){
  const c=document.createElement("canvas");c.width=1024;c.height=2048;const ctx=c.getContext("2d");if(!ctx)throw Error("Texture canvas unavailable");
  let seed=76341;function rand(){seed=(1664525*seed+1013904223)>>>0;return seed/4294967296;}
@@ -949,35 +975,74 @@ function init(){
  buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]),gl.STATIC_DRAW);
  gl.activeTexture(gl.TEXTURE0);atlas=texture();gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,makeAtlas());gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.generateMipmap(gl.TEXTURE_2D);
  gl.activeTexture(gl.TEXTURE1);target=texture();framebuffer=gl.createFramebuffer();
- ready=true;activate();last=-1;draw(current());
+ ready=true;last=-1;draw(current());
  }catch(e){failed=true;ready=false;choice.value="vector";fallback("SCHEMATIC MODE / 3D UNAVAILABLE");}
  finally{initialising=false;}
 }
 function current(){return Math.max(0,Math.min(3,3*(parseFloat(meter.style.width)||0)/100));}
+function dimensions(){
+ detail=choice.value==="cinema"?1:choice.value==="light"?0:(innerWidth<850?0:1);
+ frameCount=innerWidth<850?25:37;
+ const cap=sequenceMode()?(detail?480:320):(detail?560:340);
+ const w=Math.max(200,Math.min(cap,Math.round(host.clientWidth*.92))),h=Math.round(w*460/640);
+ if(width!==w||height!==h){
+ stopWarm();resetFrames();width=w;height=h;
+ canvas.width=w;canvas.height=h;screen.width=w;screen.height=h;
+ gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,target);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,framebuffer);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,target,0);
+ if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error("Framebuffer unavailable");
+ }
+}
+function renderGPU(p){
+ gl.viewport(0,0,width,height);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,framebuffer);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,atlas);bind(program);
+ gl.uniform1i(uniforms(program,"uPaper"),0);gl.uniform2f(uniforms(program,"uResolution"),width,height);gl.uniform1f(uniforms(program,"uProgress"),p);gl.uniform1f(uniforms(program,"uDetail"),detail);gl.drawArrays(gl.TRIANGLES,0,6);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,target);bind(post);
+ gl.uniform1i(uniforms(post,"uScene"),1);gl.uniform2f(uniforms(post,"uResolution"),width,height);gl.uniform1f(uniforms(post,"uFocus"),.36+.035*Math.sin(p));gl.uniform1f(uniforms(post,"uDetail"),detail);gl.drawArrays(gl.TRIANGLES,0,6);
+ if(gl.getError()!==gl.NO_ERROR)throw Error("Rendering failed");
+}
+function getFrame(i){
+ if(cache.has(i))return cache.get(i);
+ renderGPU(framePosition(i));
+ const image=document.createElement("canvas");image.width=width;image.height=height;
+ const ctx=image.getContext("2d",{alpha:false});if(!ctx)throw Error("Frame capture unavailable");
+ // Copy synchronously, before the WebGL drawing buffer can be cleared.
+ ctx.drawImage(canvas,0,0,width,height);cache.set(i,image);return image;
+}
+function failRendering(){ready=false;failed=true;resetFrames();choice.value="vector";fallback("SCHEMATIC MODE / 3D UNAVAILABLE");}
 function draw(p){
  if(!ready||document.hidden||choice.value==="vector"||reduced.matches)return;
  try{
- detail=choice.value==="cinema"?1:choice.value==="light"?0:(innerWidth<850?0:1);
- const cap=detail?560:340,w=Math.max(200,Math.min(cap,Math.round(host.clientWidth*.92))),h=Math.round(w*460/640);
- if(canvas.width!==w||canvas.height!==h||last<0){
- canvas.width=w;canvas.height=h;gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,target);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,w,h,0,gl.RGBA,gl.UNSIGNED_BYTE,null);gl.bindFramebuffer(gl.FRAMEBUFFER,framebuffer);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,target,0);
- if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE)throw Error("Framebuffer unavailable");last=-1;}
- if(Math.abs(p-last)<.012)return;last=p;gl.viewport(0,0,w,h);
- // First pass: render colour and scene depth into an offscreen texture.
- gl.bindFramebuffer(gl.FRAMEBUFFER,framebuffer);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,atlas);bind(program);
- gl.uniform1i(uniforms(program,"uPaper"),0);gl.uniform2f(uniforms(program,"uResolution"),w,h);gl.uniform1f(uniforms(program,"uProgress"),p);gl.uniform1f(uniforms(program,"uDetail"),detail);gl.drawArrays(gl.TRIANGLES,0,6);
- // Second pass: depth-guided blur, only in cinematic detail mode.
- gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,target);bind(post);
- gl.uniform1i(uniforms(post,"uScene"),1);gl.uniform2f(uniforms(post,"uResolution"),w,h);gl.uniform1f(uniforms(post,"uFocus"),.36+.035*Math.sin(p));gl.uniform1f(uniforms(post,"uDetail"),detail);gl.drawArrays(gl.TRIANGLES,0,6);
- if(gl.getError()!==gl.NO_ERROR)throw Error("Rendering failed");
- }catch(e){ready=false;failed=true;choice.value="vector";fallback("SCHEMATIC MODE / 3D UNAVAILABLE");}
+ dimensions();
+ if(sequenceMode()){
+ const i=frameAt(p);
+ if(i!==shown){screen2d.drawImage(getFrame(i),0,0,width,height);shown=i;}
+ activate();
+ }else{
+ if(Math.abs(p-last)>=.012){renderGPU(p);last=p;}
+ activate();
+ }
+ }catch(e){failRendering();}
 }
+function scheduleWarm(){
+ if(!warming||warmTimer||!visible||document.hidden)return;
+ warmTimer=setTimeout(()=>{warmTimer=0;if(!warming||!visible||document.hidden||!ready||!sequenceMode())return;
+ try{
+ const center=frameAt(current());let next=-1;
+ for(let d=0;d<frameCount&&next<0;d++){for(const i of [center+d,center-d]){if(i>=0&&i<frameCount&&!cache.has(i)){next=i;break;}}}
+ if(next<0){stopWarm();report();return;}
+ getFrame(next);report();
+ if(cache.size===frameCount){stopWarm();report();}else scheduleWarm();
+ }catch(e){failRendering();}
+ },100);
+}
+prepare.addEventListener("click",()=>{if(!ready||!sequenceMode())return;if(warming){stopWarm();report();}else{warming=true;report();scheduleWarm();}});
 function tick(){queued=false;if(!visible||document.hidden||choice.value==="vector"||reduced.matches)return;if(!ready)init();else draw(current());}
 function schedule(){if(!queued&&visible){queued=true;requestAnimationFrame(tick);}}
-function sync(){if(reduced.matches||choice.value==="vector"){fallback();return;}if(failed){fallback("SCHEMATIC MODE / 3D UNAVAILABLE");return;}detail=choice.value==="cinema"?1:choice.value==="light"?0:(innerWidth<850?0:1);if(ready)activate();last=-1;schedule();}
+function sync(){stopWarm();resetFrames();if(reduced.matches||choice.value==="vector"){fallback();return;}if(failed){fallback("SCHEMATIC MODE / 3D UNAVAILABLE");return;}if(choice.value==="sequence"&&!screen2d)choice.value="auto";prepare.disabled=true;schedule();}
 choice.addEventListener("change",sync);new MutationObserver(schedule).observe(meter,{attributes:true,attributeFilter:["style"]});
-if("IntersectionObserver" in window){new IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting);if(visible)schedule();},{rootMargin:"160px 0px"}).observe(host);}else{visible=true;schedule();}
-addEventListener("resize",()=>{last=-1;schedule();},{passive:true});document.addEventListener("visibilitychange",schedule);canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();ready=false;failed=true;choice.value="vector";fallback("SCHEMATIC MODE / 3D CONTEXT LOST");});
+if("IntersectionObserver" in window){new IntersectionObserver(entries=>{visible=entries.some(e=>e.isIntersecting);if(visible){schedule();scheduleWarm();}else{stopWarm();report();}},{rootMargin:"160px 0px"}).observe(host);}else{visible=true;schedule();}
+addEventListener("resize",()=>{stopWarm();resetFrames();schedule();},{passive:true});document.addEventListener("visibilitychange",()=>{if(document.hidden){stopWarm();report();}else schedule();});canvas.addEventListener("webglcontextlost",e=>{e.preventDefault();ready=false;failed=true;resetFrames();choice.value="vector";fallback("SCHEMATIC MODE / 3D CONTEXT LOST");});
 reduced.addEventListener?.("change",sync);sync();
 })();
 </script>
