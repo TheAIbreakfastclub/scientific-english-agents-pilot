@@ -1,0 +1,1244 @@
+{
+ "version": "0.2",
+ "status": {
+  "fr": "Version de travail, à faire relire par un didacticien",
+  "en": "Working draft, to be reviewed by a language-education specialist"
+ },
+ "competences": [
+  {
+   "id": "litterature",
+   "label": {
+    "fr": "Exploiter la littérature scientifique en anglais",
+    "en": "Use the scientific literature in English"
+   },
+   "purpose": {
+    "fr": "trouver, dans des publications, de quoi répondre à une question",
+    "en": "find in publications what is needed to answer a question"
+   },
+   "components": [
+    {
+     "fr": "en distinguant ce que les auteurs observent, interprètent et supposent",
+     "en": "distinguishing what authors observe, interpret and hypothesise"
+    },
+    {
+     "fr": "en reliant chaque affirmation retenue à un passage vérifiable",
+     "en": "tying each claim used to a passage that can be checked"
+    },
+    {
+     "fr": "en tenant compte du protocole, de ses limites et du statut de la publication",
+     "en": "taking into account the design, its limits and the status of the publication"
+    },
+    {
+     "fr": "en respectant les règles de citation",
+     "en": "following citation rules"
+    }
+   ],
+   "situations": [
+    {
+     "fr": "Préparation d’un projet ou d’un rapport",
+     "en": "Preparing a project or a report"
+    },
+    {
+     "fr": "Veille sur une question scientifique",
+     "en": "Keeping up with a scientific question"
+    },
+    {
+     "fr": "Séance de lecture critique (journal club)",
+     "en": "Journal club"
+    }
+   ],
+   "levels": [
+    {
+     "label": {
+      "fr": "Exploiter un article pour répondre à une question posée",
+      "en": "Use one article to answer a set question"
+     },
+     "ac": [
+      {
+       "fr": "Choisir son parcours de lecture selon la question, plutôt que lire de bout en bout",
+       "en": "Choose a reading path to suit the question, rather than reading from start to finish"
+      },
+      {
+       "fr": "Reconnaître, dans le choix des verbes et des modaux, le degré de certitude des auteurs",
+       "en": "Recognise the authors’ degree of certainty in their verbs and modals"
+      },
+      {
+       "fr": "Confronter le texte aux figures et aux tableaux",
+       "en": "Check the text against figures and tables"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Confronter plusieurs sources sur une même question",
+      "en": "Compare several sources on the same question"
+     },
+     "ac": [
+      {
+       "fr": "Expliquer un désaccord entre études par leurs méthodes, avant d’y voir une erreur",
+       "en": "Explain a disagreement between studies by their methods before assuming an error"
+      },
+      {
+       "fr": "Considérer un article comme une position dans un débat",
+       "en": "Treat an article as a position in a debate"
+      },
+      {
+       "fr": "Reformuler une idée sans en changer la portée",
+       "en": "Paraphrase an idea without changing its scope"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Fonder une recherche sur un corpus choisi",
+      "en": "Ground a research project in a chosen body of literature"
+     },
+     "ac": [
+      {
+       "fr": "Justifier le périmètre d’un corpus et ce qu’il laisse de côté",
+       "en": "Justify the scope of a corpus and what it leaves out"
+      },
+      {
+       "fr": "Faire émerger une question non résolue à partir de limites récurrentes",
+       "en": "Draw out an unresolved question from recurring limitations"
+      },
+      {
+       "fr": "Réviser sa position quand une source est corrigée ou rétractée",
+       "en": "Revise a position when a source is corrected or retracted"
+      }
+     ]
+    }
+   ],
+   "scales": [
+    "reading",
+    "text",
+    "data",
+    "oral"
+   ],
+   "example": {
+    "discipline": {
+     "fr": "Biologie",
+     "en": "Biology"
+    },
+    "level": 2,
+    "year": "M1",
+    "profile": {
+     "fr": "lecture B2, oral B1",
+     "en": "reading B2, speaking B1"
+    },
+    "task": {
+     "fr": "Deux articles se contredisent. Votre équipe doit dire au responsable du projet s’ils justifient une nouvelle expérience.",
+     "en": "Two articles contradict each other. Your team must tell the project leader whether they justify a new experiment."
+    },
+    "product": {
+     "fr": "Une note d’une page, présentée en cinq minutes",
+     "en": "A one-page brief, presented in five minutes"
+    },
+    "traces": [
+     {
+      "fr": "Tableau de confrontation annoté",
+      "en": "Annotated comparison table"
+     },
+     {
+      "fr": "Note finale",
+      "en": "Final brief"
+     },
+     {
+      "fr": "Court texte individuel : ce qui a confirmé ou modifié votre avis",
+      "en": "Short individual account: what confirmed or changed your view"
+     }
+    ],
+    "science": {
+     "fr": "La recommandation découle des méthodes comparées, pas du nombre d’articles.",
+     "en": "The recommendation follows from the methods compared, not from the number of articles."
+    },
+    "language": {
+     "fr": "Les verbes de citation respectent la certitude exprimée par les auteurs.",
+     "en": "Reporting verbs respect the certainty expressed by the authors."
+    },
+    "ac_targeted": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "etude",
+   "label": {
+    "fr": "Communiquer une étude scientifique à des pairs",
+    "en": "Communicate a scientific study to peers"
+   },
+   "purpose": {
+    "fr": "rendre compte d’un travail à des personnes du domaine",
+    "en": "report on work to people in the field"
+   },
+   "components": [
+    {
+     "fr": "en proportionnant chaque conclusion aux données",
+     "en": "keeping each conclusion in proportion to the data"
+    },
+    {
+     "fr": "en respectant les conventions du genre et de la discipline",
+     "en": "following the conventions of the genre and the discipline"
+    },
+    {
+     "fr": "en rendant la démarche vérifiable",
+     "en": "making the method open to checking"
+    },
+    {
+     "fr": "en guidant le public vers le message principal",
+     "en": "guiding the audience to the main message"
+    }
+   ],
+   "situations": [
+    {
+     "fr": "Compte rendu de travaux expérimentaux ou numériques",
+     "en": "Report on experimental or computational work"
+    },
+    {
+     "fr": "Session de posters ou congrès étudiant",
+     "en": "Poster session or student conference"
+    },
+    {
+     "fr": "Rédaction d’un article ou d’un mémoire",
+     "en": "Writing an article or a dissertation"
+    }
+   ],
+   "levels": [
+    {
+     "label": {
+      "fr": "Rendre compte d’un travail réalisé en formation",
+      "en": "Report on work done during a course"
+     },
+     "ac": [
+      {
+       "fr": "Séparer la description d’un résultat de son explication",
+       "en": "Separate the description of a result from its explanation"
+      },
+      {
+       "fr": "Traiter une figure comme un argument, non comme une illustration",
+       "en": "Treat a figure as an argument, not an illustration"
+      },
+      {
+       "fr": "Faire sentir au lecteur ce qui a été fait, observé ou déduit",
+       "en": "Make clear to readers what was done, observed or inferred"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Communiquer une étude selon un genre choisi",
+      "en": "Communicate a study in a chosen genre"
+     },
+     "ac": [
+      {
+       "fr": "Organiser le propos autour d’une question, non de la chronologie du travail",
+       "en": "Organise the account around a question, not the order in which the work was done"
+      },
+      {
+       "fr": "Employer la prudence linguistique comme une marque de rigueur",
+       "en": "Use hedging as a sign of rigour"
+      },
+      {
+       "fr": "Reconstruire un même contenu pour l’écrit, puis pour l’oral",
+       "en": "Rebuild the same content for writing, then for speaking"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Soutenir une recherche originale devant sa communauté",
+      "en": "Defend original research before its community"
+     },
+     "ac": [
+      {
+       "fr": "Situer sa contribution parmi les travaux existants",
+       "en": "Position a contribution among existing work"
+      },
+      {
+       "fr": "Faire des limites une partie de l’argumentation",
+       "en": "Make limitations part of the argument"
+      },
+      {
+       "fr": "Construire le propos en anticipant les objections d’un spécialiste",
+       "en": "Build the account by anticipating a specialist’s objections"
+      }
+     ]
+    }
+   ],
+   "scales": [
+    "written",
+    "oral",
+    "data",
+    "reading"
+   ],
+   "example": {
+    "discipline": {
+     "fr": "Physique-chimie",
+     "en": "Physics and chemistry"
+    },
+    "level": 1,
+    "year": "L2",
+    "profile": {
+     "fr": "lecture B2, écrit B1",
+     "en": "reading B2, writing B1"
+    },
+    "task": {
+     "fr": "Un groupe partenaire doit refaire votre mesure à partir de votre seul compte rendu, puis discuter votre figure principale.",
+     "en": "A partner group must repeat your measurement using only your report, then discuss your main figure."
+    },
+    "product": {
+     "fr": "Un compte rendu de deux pages, puis une version corrigée",
+     "en": "A two-page report, then a revised version"
+    },
+    "traces": [
+     {
+      "fr": "Première version",
+      "en": "First draft"
+     },
+     {
+      "fr": "Retours du groupe partenaire",
+      "en": "Feedback from the partner group"
+     },
+     {
+      "fr": "Version corrigée, avec une justification individuelle",
+      "en": "Revised version, with individual reasons"
+     }
+    ],
+    "science": {
+     "fr": "Le groupe partenaire peut refaire la mesure et estimer son incertitude.",
+     "en": "The partner group can repeat the measurement and estimate its uncertainty."
+    },
+    "language": {
+     "fr": "Les étapes s’enchaînent sans ambiguïté ; les quantités et unités sont lisibles.",
+     "en": "Steps follow each other without ambiguity; quantities and units are clear."
+    },
+    "ac_targeted": [
+     0,
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "debat",
+   "label": {
+    "fr": "Débattre de résultats scientifiques",
+    "en": "Debate scientific results"
+   },
+   "purpose": {
+    "fr": "défendre et réviser une position face à des interlocuteurs",
+    "en": "defend and revise a position in dialogue with others"
+   },
+   "components": [
+    {
+     "fr": "en argumentant à partir de données",
+     "en": "arguing from data"
+    },
+    {
+     "fr": "en reformulant fidèlement la position d’autrui",
+     "en": "restating other people’s positions faithfully"
+    },
+    {
+     "fr": "en critiquant le travail, jamais la personne",
+     "en": "criticising the work, never the person"
+    },
+    {
+     "fr": "en rendant ses critères de jugement explicites",
+     "en": "making the criteria for judgement explicit"
+    }
+   ],
+   "situations": [
+    {
+     "fr": "Réunion où il faut trancher entre des résultats divergents",
+     "en": "Meeting to decide between conflicting results"
+    },
+    {
+     "fr": "Questions après une présentation",
+     "en": "Questions after a presentation"
+    },
+    {
+     "fr": "Évaluation par les pairs",
+     "en": "Peer review"
+    }
+   ],
+   "levels": [
+    {
+     "label": {
+      "fr": "Discuter la solidité d’un résultat isolé",
+      "en": "Discuss how sound a single result is"
+     },
+     "ac": [
+      {
+       "fr": "Chercher la comparaison avant d’accepter un résultat",
+       "en": "Look for the comparison before accepting a result"
+      },
+      {
+       "fr": "Envisager plusieurs explications pour une même observation",
+       "en": "Consider several explanations for the same observation"
+      },
+      {
+       "fr": "Formuler un désaccord comme une question sur les données",
+       "en": "Phrase disagreement as a question about the data"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Argumenter une position à partir de données divergentes",
+      "en": "Argue a position from conflicting data"
+     },
+     "ac": [
+      {
+       "fr": "Peser les preuves selon la question posée",
+       "en": "Weigh evidence according to the question asked"
+      },
+      {
+       "fr": "Concéder un point sans abandonner sa position",
+       "en": "Concede a point without giving up a position"
+      },
+      {
+       "fr": "Distinguer un résultat non significatif d’une absence d’effet",
+       "en": "Distinguish a non-significant result from the absence of an effect"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Expertiser un travail scientifique",
+      "en": "Review a piece of scientific work as a peer"
+     },
+     "ac": [
+      {
+       "fr": "Séparer un défaut majeur d’une amélioration possible",
+       "en": "Separate a major flaw from a possible improvement"
+      },
+      {
+       "fr": "Considérer une critique reçue comme une ressource pour renforcer un travail",
+       "en": "Treat criticism received as a resource for strengthening work"
+      },
+      {
+       "fr": "Assumer une recommandation malgré l’incertitude",
+       "en": "Stand by a recommendation despite uncertainty"
+      }
+     ]
+    }
+   ],
+   "scales": [
+    "discussion",
+    "listening",
+    "reading",
+    "written"
+   ],
+   "example": {
+    "discipline": {
+     "fr": "Maths-informatique",
+     "en": "Mathematics and computer science"
+    },
+    "level": 2,
+    "year": "L3",
+    "profile": {
+     "fr": "interaction B2, écrit B2",
+     "en": "interaction B2, writing B2"
+    },
+    "task": {
+     "fr": "Deux modèles donnent des prédictions différentes sur les mêmes données. Un comité doit en retenir un.",
+     "en": "Two models give different predictions on the same data. A panel must choose one."
+    },
+    "product": {
+     "fr": "Un débat de vingt minutes et une décision écrite",
+     "en": "A twenty-minute debate and a written decision"
+    },
+    "traces": [
+     {
+      "fr": "Fiche d’arguments individuelle",
+      "en": "Individual argument sheet"
+     },
+     {
+      "fr": "Enregistrement ou grille d’observation du débat",
+      "en": "Recording or observation grid of the debate"
+     },
+     {
+      "fr": "Décision écrite",
+      "en": "Written decision"
+     }
+    ],
+    "science": {
+     "fr": "Le choix découle des critères annoncés et tient compte des limites de chaque modèle.",
+     "en": "The choice follows from the stated criteria and addresses each model’s limits."
+    },
+    "language": {
+     "fr": "L’adversaire juge la reformulation exacte, et la réponse porte bien sur cet argument.",
+     "en": "The opponent accepts the restatement as accurate, and the reply addresses that argument."
+    },
+    "ac_targeted": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "publics",
+   "label": {
+    "fr": "Adapter un savoir scientifique à un public non spécialiste",
+    "en": "Adapt scientific knowledge for a non-specialist audience"
+   },
+   "purpose": {
+    "fr": "faire comprendre une notion ou un résultat hors du domaine",
+    "en": "make an idea or a result understood outside the field"
+   },
+   "components": [
+    {
+     "fr": "en partant de ce que le public sait et attend",
+     "en": "starting from what the audience knows and expects"
+    },
+    {
+     "fr": "en simplifiant sans fausser",
+     "en": "simplifying without distorting"
+    },
+    {
+     "fr": "en signalant ce qui reste incertain",
+     "en": "signalling what remains uncertain"
+    },
+    {
+     "fr": "en choisissant des mots et des visuels respectueux du public",
+     "en": "choosing words and visuals that respect the audience"
+    }
+   ],
+   "situations": [
+    {
+     "fr": "Médiation scientifique : exposition, vidéo, atelier",
+     "en": "Public engagement: exhibition, video, workshop"
+    },
+    {
+     "fr": "Information de patients, d’usagers ou de clients",
+     "en": "Informing patients, users or clients"
+    },
+    {
+     "fr": "Note destinée à des décideurs",
+     "en": "Briefing for decision-makers"
+    }
+   ],
+   "levels": [
+    {
+     "label": {
+      "fr": "Expliquer une notion à des étudiants d’une autre filière",
+      "en": "Explain an idea to students from another field"
+     },
+     "ac": [
+      {
+       "fr": "Repérer les mots qui font obstacle, même courants",
+       "en": "Spot the words that get in the way, even everyday ones"
+      },
+      {
+       "fr": "Choisir une analogie et en indiquer la limite",
+       "en": "Choose an analogy and state its limits"
+      },
+      {
+       "fr": "Vérifier la compréhension au lieu de la supposer",
+       "en": "Check understanding instead of assuming it"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Adapter un résultat à un public identifié",
+      "en": "Adapt a result for an identified audience"
+     },
+     "ac": [
+      {
+       "fr": "Sélectionner l’information selon l’usage qu’en fera le public",
+       "en": "Select information according to how the audience will use it"
+      },
+      {
+       "fr": "Rendre un risque ou un ordre de grandeur interprétable",
+       "en": "Make a risk or an order of magnitude interpretable"
+      },
+      {
+       "fr": "Anticiper l’effet d’un mot ou d’un titre sur l’interprétation",
+       "en": "Anticipate the effect of a word or headline on interpretation"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Communiquer une recherche dans un contexte à enjeu",
+      "en": "Communicate research when the stakes are high"
+     },
+     "ac": [
+      {
+       "fr": "Distinguer ce que la science établit de ce qui relève d’un choix",
+       "en": "Distinguish what science establishes from what is a matter of choice"
+      },
+      {
+       "fr": "Exposer une incertitude sans affaiblir ce qui est établi",
+       "en": "Explain uncertainty without weakening what is established"
+      },
+      {
+       "fr": "Répondre des effets prévisibles d’un message",
+       "en": "Take responsibility for the foreseeable effects of a message"
+      }
+     ]
+    }
+   ],
+   "scales": [
+    "adapt",
+    "text",
+    "oral",
+    "reading"
+   ],
+   "example": {
+    "discipline": {
+     "fr": "Santé",
+     "en": "Health"
+    },
+    "level": 2,
+    "year": "M1",
+    "profile": {
+     "fr": "oral B2, lecture C1",
+     "en": "speaking B2, reading C1"
+    },
+    "task": {
+     "fr": "Une association de patients vous demande d’expliquer un essai clinique (données simulées).",
+     "en": "A patient association asks you to explain a clinical trial (simulated data)."
+    },
+    "product": {
+     "fr": "Une intervention de cinq minutes et un feuillet d’une page",
+     "en": "A five-minute talk and a one-page leaflet"
+    },
+    "traces": [
+     {
+      "fr": "Résultat d’origine et version adaptée, côte à côte",
+      "en": "Original result and adapted version, side by side"
+     },
+     {
+      "fr": "Retours d’un lecteur non spécialiste",
+      "en": "Feedback from a non-specialist reader"
+     },
+     {
+      "fr": "Justification de trois choix de mots",
+      "en": "Reasons for three word choices"
+     }
+    ],
+    "science": {
+     "fr": "Bénéfices, risques et inconnues restent exacts après simplification.",
+     "en": "Benefits, risks and unknowns remain accurate after simplification."
+    },
+    "language": {
+     "fr": "Un non-spécialiste reformule correctement le message principal.",
+     "en": "A non-specialist can correctly restate the main message."
+    },
+    "ac_targeted": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "equipe",
+   "label": {
+    "fr": "Coopérer dans une équipe scientifique internationale",
+    "en": "Co-operate in an international scientific team"
+   },
+   "purpose": {
+    "fr": "mener un travail commun en anglais",
+    "en": "carry out shared work in English"
+   },
+   "components": [
+    {
+     "fr": "en vérifiant la compréhension mutuelle",
+     "en": "checking mutual understanding"
+    },
+    {
+     "fr": "en gardant une trace des décisions et des données",
+     "en": "keeping a record of decisions and data"
+    },
+    {
+     "fr": "en respectant la sécurité, l’éthique et le rôle de chacun",
+     "en": "respecting safety, ethics and each person’s role"
+    },
+    {
+     "fr": "en tenant compte des langues et des usages de l’équipe",
+     "en": "taking into account the team’s languages and customs"
+    }
+   ],
+   "situations": [
+    {
+     "fr": "Travaux pratiques ou projet en groupe plurilingue",
+     "en": "Lab class or project in a multilingual group"
+    },
+    {
+     "fr": "Réunion de laboratoire ou de projet",
+     "en": "Laboratory or project meeting"
+    },
+    {
+     "fr": "Stage ou collaboration à distance",
+     "en": "Placement or remote collaboration"
+    }
+   ],
+   "levels": [
+    {
+     "label": {
+      "fr": "Réaliser une tâche technique en équipe",
+      "en": "Carry out a technical task as a team"
+     },
+     "ac": [
+      {
+       "fr": "Considérer l’incompréhension comme un risque à traiter, non comme une faute à cacher",
+       "en": "Treat misunderstanding as a risk to manage, not a fault to hide"
+      },
+      {
+       "fr": "Signaler une erreur tôt et factuellement",
+       "en": "Report an error early and factually"
+      },
+      {
+       "fr": "Tenir une trace qu’un autre peut exploiter",
+       "en": "Keep a record that someone else can use"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Organiser un travail partagé",
+      "en": "Organise shared work"
+     },
+     "ac": [
+      {
+       "fr": "Clarifier un désaccord de méthode avant de répartir les tâches",
+       "en": "Clarify a disagreement about method before sharing out tasks"
+      },
+      {
+       "fr": "Transformer une discussion en décisions attribuées",
+       "en": "Turn a discussion into decisions with named owners"
+      },
+      {
+       "fr": "Ajuster son anglais pour être compris de tous",
+       "en": "Adjust one’s English so that everyone understands"
+      }
+     ]
+    },
+    {
+     "label": {
+      "fr": "Piloter un projet scientifique à plusieurs",
+      "en": "Steer a shared scientific project"
+     },
+     "ac": [
+      {
+       "fr": "Négocier entre exigence scientifique et contraintes",
+       "en": "Negotiate between scientific standards and constraints"
+      },
+      {
+       "fr": "Faire contribuer les membres moins à l’aise en anglais",
+       "en": "Bring in members who are less at ease in English"
+      },
+      {
+       "fr": "Renégocier le plan quand un écart en change le sens",
+       "en": "Renegotiate the plan when a departure changes its purpose"
+      }
+     ]
+    }
+   ],
+   "scales": [
+    "coop",
+    "peers",
+    "discussion"
+   ],
+   "example": {
+    "discipline": {
+     "fr": "Ingénierie",
+     "en": "Engineering"
+    },
+    "level": 3,
+    "year": "M2",
+    "profile": {
+     "fr": "interaction B2",
+     "en": "interaction B2"
+    },
+    "task": {
+     "fr": "Une équipe répartie sur deux sites découvre un écart au cahier des charges. Elle doit décider de la suite.",
+     "en": "A team split across two sites finds a departure from the specification. It must decide what to do next."
+    },
+    "product": {
+     "fr": "Une réunion de trente minutes et un relevé de décisions",
+     "en": "A thirty-minute meeting and a record of decisions"
+    },
+    "traces": [
+     {
+      "fr": "Message d’alerte initial",
+      "en": "Initial alert message"
+     },
+     {
+      "fr": "Relevé de décisions",
+      "en": "Record of decisions"
+     },
+     {
+      "fr": "Bilan individuel de la coopération",
+      "en": "Individual review of the co-operation"
+     }
+    ],
+    "science": {
+     "fr": "La décision s’appuie sur une analyse des conséquences techniques.",
+     "en": "The decision rests on an analysis of the technical consequences."
+    },
+    "language": {
+     "fr": "Les décisions sont reformulées et confirmées par les deux sites.",
+     "en": "Decisions are restated and confirmed by both sites."
+    },
+    "ac_targeted": [
+     0,
+     2
+    ]
+   }
+  }
+ ],
+ "stages": [
+  {
+   "fr": "Niveau 1 · repère L1-L2",
+   "en": "Level 1 · around years 1-2"
+  },
+  {
+   "fr": "Niveau 2 · repère L3-M1",
+   "en": "Level 2 · around year 3-Master 1"
+  },
+  {
+   "fr": "Niveau 3 · repère M2",
+   "en": "Level 3 · around Master 2"
+  }
+ ],
+ "cefr": [
+  {
+   "id": "reading",
+   "label": {
+    "fr": "Lire pour s’informer et argumenter",
+    "en": "Reading for information and argument"
+   },
+   "scale": "Reading for information and argument",
+   "B1": {
+    "fr": "Dégage les conclusions d’un texte clairement structuré",
+    "en": "Picks out the conclusions of a clearly structured text"
+   },
+   "B2": {
+    "fr": "Tire des idées de sources spécialisées de son domaine et repère les prises de position",
+    "en": "Gathers ideas from specialised sources in their field and spots the stance taken"
+   },
+   "C1": {
+    "fr": "Comprend en détail des textes longs, y compris les attitudes implicites",
+    "en": "Understands long texts in detail, including implied attitudes"
+   },
+   "A2": {
+    "fr": "Repère une information précise dans un document simple",
+    "en": "Finds specific information in a simple document"
+   }
+  },
+  {
+   "id": "listening",
+   "label": {
+    "fr": "Écouter un exposé",
+    "en": "Listening to a talk"
+   },
+   "scale": "Understanding as a member of a live audience",
+   "B1": {
+    "fr": "Suit un exposé simple dans son domaine",
+    "en": "Follows a straightforward talk in their field"
+   },
+   "B2": {
+    "fr": "Suit l’essentiel d’un exposé complexe et distingue faits et opinions",
+    "en": "Follows the essentials of a complex talk and tells facts from opinions"
+   },
+   "C1": {
+    "fr": "Suit sans grand effort la plupart des conférences et débats",
+    "en": "Follows most lectures and debates with relative ease"
+   },
+   "A2": {
+    "fr": "Suit les grandes lignes d’un exposé simple, lent et illustré",
+    "en": "Follows the outline of a simple, slow talk with visuals"
+   }
+  },
+  {
+   "id": "written",
+   "label": {
+    "fr": "Écrire un rapport",
+    "en": "Writing a report"
+   },
+   "scale": "Reports and essays",
+   "B1": {
+    "fr": "Écrit un rapport bref et simple",
+    "en": "Writes a brief, simple report"
+   },
+   "B2": {
+    "fr": "Décrit un processus complexe, argumente et synthétise des sources",
+    "en": "Describes a complex process, argues a case and synthesises sources"
+   },
+   "C1": {
+    "fr": "Structure un exposé long sur un sujet complexe",
+    "en": "Structures a long account of a complex subject"
+   },
+   "A2": {
+    "fr": "Relie des phrases simples sur un sujet familier",
+    "en": "Links simple sentences on a familiar subject"
+   }
+  },
+  {
+   "id": "oral",
+   "label": {
+    "fr": "Présenter à l’oral",
+    "en": "Giving a talk"
+   },
+   "scale": "Addressing audiences",
+   "B1": {
+    "fr": "Présente un sujet familier préparé ; peut faire répéter les questions",
+    "en": "Gives a prepared talk on a familiar topic; may need questions repeated"
+   },
+   "B2": {
+    "fr": "Présente avec méthode, s’écarte de ses notes et répond aux questions",
+    "en": "Presents systematically, departs from notes and handles questions"
+   },
+   "C1": {
+    "fr": "Présente un sujet complexe et gère les interruptions",
+    "en": "Presents a complex subject and deals with interruptions"
+   },
+   "A2": {
+    "fr": "Présente un court sujet répété à l’avance ; répond avec de l’aide",
+    "en": "Gives a short rehearsed talk; answers questions with help"
+   }
+  },
+  {
+   "id": "discussion",
+   "label": {
+    "fr": "Discuter en réunion",
+    "en": "Discussing in meetings"
+   },
+   "scale": "Formal discussion (meetings)",
+   "B1": {
+    "fr": "Exprime un avis clair, mais débat difficilement",
+    "en": "States a clear view, but finds debate difficult"
+   },
+   "B2": {
+    "fr": "Participe activement et repère les arguments pour et contre",
+    "en": "Takes an active part and identifies arguments for and against"
+   },
+   "C1": {
+    "fr": "Défend une position et conteste avec tact",
+    "en": "Argues a position and challenges others tactfully"
+   },
+   "A2": {
+    "fr": "Donne un avis simple si on le sollicite, sur un problème concret",
+    "en": "Gives a simple opinion when asked, on a practical problem"
+   }
+  },
+  {
+   "id": "coop",
+   "label": {
+    "fr": "Coopérer pour un but commun",
+    "en": "Working towards a shared goal"
+   },
+   "scale": "Goal-oriented co-operation",
+   "B1": {
+    "fr": "Explique un problème et compare des options simples",
+    "en": "Explains a problem and compares simple options"
+   },
+   "B2": {
+    "fr": "Suit des consignes détaillées et pèse plusieurs approches",
+    "en": "Follows detailed instructions and weighs several approaches"
+   },
+   "C1": {
+    "fr": "Cadre une discussion pour aboutir à une décision et résume des points de vue multiples",
+    "en": "Frames a discussion to reach a decision and summarises multiple viewpoints"
+   },
+   "A2": {
+    "fr": "Accomplit une tâche simple et dit quand il ne comprend pas",
+    "en": "Carries out a simple task and says when they do not understand"
+   }
+  },
+  {
+   "id": "peers",
+   "label": {
+    "fr": "Faciliter les échanges d’un groupe",
+    "en": "Helping a group work together"
+   },
+   "scale": "Facilitating collaborative interaction with peers",
+   "B1": {
+    "fr": "Relance par des questions simples et demande l’avis des autres",
+    "en": "Keeps talk going with simple questions and asks for others’ views"
+   },
+   "B2": {
+    "fr": "Résume ce qui a été dit et fait avancer l’organisation du travail",
+    "en": "Summarises what has been said and moves the organisation of work forward"
+   },
+   "C1": {
+    "fr": "Équilibre les prises de parole et recentre la discussion avec tact",
+    "en": "Balances contributions and refocuses discussion tactfully"
+   },
+   "A2": {
+    "fr": "Participe à une tâche simple si l’on parle lentement",
+    "en": "Joins in a simple task if others speak slowly"
+   }
+  },
+  {
+   "id": "data",
+   "label": {
+    "fr": "Expliquer des données",
+    "en": "Explaining data"
+   },
+   "scale": "Explaining data",
+   "B1": {
+    "fr": "Interprète et décrit la tendance générale d’un graphique simple",
+    "en": "Interprets and describes the overall trend of a simple graph"
+   },
+   "B2": {
+    "fr": "Interprète et décrit de façon fiable les détails d’un graphique complexe de son domaine",
+    "en": "Reliably interprets and describes the details of a complex chart in their field"
+   },
+   "C1": {
+    "fr": "Interprète et décrit clairement les points saillants d’un graphique complexe, sur un sujet exigeant",
+    "en": "Clearly interprets and describes the salient points of a complex chart on a demanding topic"
+   },
+   "A2": {
+    "fr": "Décrit à l’oral un visuel simple et familier",
+    "en": "Describes a simple, familiar visual in speech"
+   }
+  },
+  {
+   "id": "text",
+   "label": {
+    "fr": "Restituer un texte",
+    "en": "Processing a text"
+   },
+   "scale": "Processing text",
+   "B1": {
+    "fr": "Résume un texte clair sur un sujet familier",
+    "en": "Summarises a clear text on a familiar subject"
+   },
+   "B2": {
+    "fr": "Synthétise plusieurs sources de son domaine",
+    "en": "Synthesises several sources in their field"
+   },
+   "C1": {
+    "fr": "Résume des textes longs et exigeants, nuances comprises",
+    "en": "Summarises long, demanding texts, including fine distinctions"
+   },
+   "A2": {
+    "fr": "Donne les points principaux d’un texte court et simple",
+    "en": "Gives the main points of a short, simple text"
+   }
+  },
+  {
+   "id": "adapt",
+   "label": {
+    "fr": "Adapter son langage",
+    "en": "Adapting language"
+   },
+   "scale": "Strategies to explain a new concept: Adapting language",
+   "B1": {
+    "fr": "Reformule simplement un court passage familier",
+    "en": "Rephrases a short, familiar passage simply"
+   },
+   "B2": {
+    "fr": "Reformule un contenu technique pour des non-spécialistes",
+    "en": "Rephrases technical content for non-specialists"
+   },
+   "C1": {
+    "fr": "Ajuste syntaxe et jargon pour rendre accessible un texte spécialisé",
+    "en": "Adjusts syntax and jargon to make specialist material accessible"
+   },
+   "A2": {
+    "fr": "Redit autrement l’idée principale d’un message simple",
+    "en": "Says the main point of a simple message in another way"
+   }
+  }
+ ],
+ "supports": [
+  {
+   "level": "A2",
+   "text": {
+    "fr": "Gardez la question scientifique. Appuyez-vous sur des figures, des textes très courts et des modèles de phrases. Acceptez une préparation en français.",
+    "en": "Keep the scientific question. Use figures, very short texts and model sentences. Allow preparation in French."
+   }
+  },
+  {
+   "level": "B1",
+   "text": {
+    "fr": "Gardez l’exigence scientifique. Réduisez la longueur du texte, donnez un glossaire et des amorces de phrases, laissez du temps de préparation.",
+    "en": "Keep the scientific demand. Shorten the text, give a glossary and sentence starters, allow preparation time."
+   }
+  },
+  {
+   "level": "B2",
+   "text": {
+    "fr": "Utilisez des documents authentiques. Concentrez l’aide sur la nuance, l’enchaînement des idées et les échanges non préparés. Confiez la synthèse des échanges.",
+    "en": "Use authentic documents. Focus support on nuance, the flow of ideas and unprepared exchanges. Ask students to summarise the discussion."
+   }
+  },
+  {
+   "level": "C1",
+   "text": {
+    "fr": "Travaillez le positionnement, le registre et la réponse aux objections. Confiez l’animation d’un groupe de niveaux différents.",
+    "en": "Work on stance, register and answering objections. Ask students to lead a mixed-level group."
+   }
+  }
+ ],
+ "rules": [
+  {
+   "fr": "Une seule production ne suffit pas. Réunissez plusieurs traces, issues d’au moins deux situations différentes.",
+   "en": "One piece of work is not enough. Collect several pieces of evidence, from at least two different situations."
+  },
+  {
+   "fr": "Dans un travail de groupe, exigez au moins une trace individuelle.",
+   "en": "In group work, require at least one individual piece of evidence."
+  },
+  {
+   "fr": "Évaluez séparément la science et la langue. Une erreur de grammaire n’annule pas un raisonnement juste. Si l’erreur change le sens, signalez-la dans les deux.",
+   "en": "Assess science and language separately. A grammar mistake does not cancel sound reasoning. If the error changes the meaning, flag it in both."
+  },
+  {
+   "fr": "Ne déduisez jamais un niveau CECRL d’une note, d’une année d’études ou d’un seul texte.",
+   "en": "Never infer a CEFR level from a mark, a year of study or a single text."
+  },
+  {
+   "fr": "L’étudiant choisit et commente ses traces. L’équipe enseignante décide.",
+   "en": "Students select and comment on their evidence. The teaching team decides."
+  }
+ ],
+ "profiles": [
+  {
+   "label": {
+    "fr": "Vous enseignez l’anglais",
+    "en": "You teach English"
+   },
+   "text": {
+    "fr": "Vérifiez la question scientifique avec un collègue de la discipline. Évaluez la langue au service du raisonnement, pas la justesse d’un contenu que vous ne maîtrisez pas.",
+    "en": "Check the scientific question with a colleague in the discipline. Assess language in the service of reasoning, not the accuracy of content outside your expertise."
+   }
+  },
+  {
+   "label": {
+    "fr": "Vous enseignez une science en anglais",
+    "en": "You teach a science in English"
+   },
+   "text": {
+    "fr": "Choisissez un seul objectif de langue par séance, annoncé aux étudiants. Prévoyez des moments de reformulation. Notez la langue seulement si elle a été travaillée.",
+    "en": "Choose a single language aim per class and tell students what it is. Plan moments for rephrasing. Mark language only if it has been taught."
+   }
+  }
+ ],
+ "checks": [
+  {
+   "fr": "La tâche a-t-elle un destinataire et un enjeu crédibles ?",
+   "en": "Does the task have a credible audience and real stakes?"
+  },
+  {
+   "fr": "Oblige-t-elle à combiner science, langue et méthode ?",
+   "en": "Does it require students to combine science, language and method?"
+  },
+  {
+   "fr": "Peut-on la réussir en récitant ? Si oui, revoyez-la.",
+   "en": "Could students succeed by reciting? If so, rework it."
+  },
+  {
+   "fr": "Les étudiants auront-ils un retour, puis l’occasion de s’en servir ?",
+   "en": "Will students receive feedback, then a chance to use it?"
+  },
+  {
+   "fr": "La compétence sera-t-elle remobilisée dans une autre situation ?",
+   "en": "Will the competency be used again in a different situation?"
+  }
+ ],
+ "limits": [
+  {
+   "fr": "Ce référentiel aide à concevoir des séquences. Il ne remplace pas le référentiel d’un diplôme, qui se construit en équipe.",
+   "en": "This framework helps design teaching sequences. It does not replace a degree framework, which a team builds together."
+  },
+  {
+   "fr": "Les repères d’années sont indicatifs. Ils n’ont pas été validés auprès d’étudiants.",
+   "en": "Year landmarks are indicative. They have not been validated with students."
+  },
+  {
+   "fr": "Les repères CECRL sont des reformulations abrégées. Le texte du Conseil de l’Europe fait foi.",
+   "en": "CEFR landmarks are shortened paraphrases. The Council of Europe text is authoritative."
+  }
+ ],
+ "sources": [
+  [
+   "Tardif, J. (2006). L’évaluation des compétences. Chenelière Éducation.",
+   ""
+  ],
+  [
+   "Université de Strasbourg (2021). Comprendre l’approche par compétences : livret Tardif.",
+   "https://adces.unistra.fr/wp-content/uploads/2021/10/Livret-tardif.pdf"
+  ],
+  [
+   "Georges, F. & Poumay, M. (2020). Rédiger le référentiel de compétences du BUT. ADIUT.",
+   "https://orbi.uliege.be/bitstream/2268/252906/1/IMPRIMER_%20Guide_competences_ADIUT_FINAL.pdf"
+  ],
+  [
+   "Council of Europe (2020). CEFR Companion Volume.",
+   "https://rm.coe.int/16809ea0d4"
+  ]
+ ],
+ "legacy": [
+  [
+   "WP1, WP2, WP3, WP6",
+   "etude",
+   {
+    "fr": "genres et tâches",
+    "en": "genres and tasks"
+   }
+  ],
+  [
+   "WP4",
+   "litterature",
+   {
+    "fr": "genre",
+    "en": "genre"
+   }
+  ],
+  [
+   "OM1",
+   "etude",
+   {
+    "fr": "tâche",
+    "en": "task"
+   }
+  ],
+  [
+   "OM3",
+   "debat",
+   {
+    "fr": "situation",
+    "en": "situation"
+   }
+  ],
+  [
+   "CR1, CR2",
+   "litterature",
+   {
+    "fr": "ressource",
+    "en": "resource"
+   }
+  ],
+  [
+   "CR3",
+   "debat",
+   {
+    "fr": "situation",
+    "en": "situation"
+   }
+  ],
+  [
+   "LC1, LC4, LC5",
+   null,
+   {
+    "fr": "ressources de langue, mobilisées par toutes les compétences",
+    "en": "language resources, used by every competency"
+   }
+  ],
+  [
+   "WP5, OM2, OM4, CR4, LC2, LC3",
+   null,
+   {
+    "fr": "codes jamais définis, abandonnés",
+    "en": "codes never defined, dropped"
+   }
+  ]
+ ]
+}

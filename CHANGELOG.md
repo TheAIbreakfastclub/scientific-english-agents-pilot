@@ -2,6 +2,23 @@
 
 All notable changes documented here.
 
+## [Unreleased]
+
+### Added
+- data/referentiel.json: bilingual competency framework (five competencies, three levels, CEFR landmarks A2-C1), published as docs/referentiel.html
+- build/render_referentiel.py and build/sync_sources.py: generated pages, checked by tests/test_site.py
+- Studio: competency, success criterion and transfer for each example; metadata, icon and licence link
+- Evidence Lab: retraction, expression-of-concern and correction notices from Crossref and PubMed
+
+### Fixed
+- Studio: learner text is kept when the agent or mode changes; "Use your own text" opens the matching agent; cut-off responses are reported; the key survives a failed request
+- Studio: embedded prompts had drifted from src/ (Writing Coach)
+- Accessible names of the six task buttons; mobile navigation
+
+### Removed
+- AI-detection protocol based on writing style
+- Conversion of /20 scores into CEFR levels, and the unsourced "CEFR-AW" reference
+
 ## [3.1.0] - 2026-06-14
 
 ### Added
