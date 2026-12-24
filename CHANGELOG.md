@@ -13,6 +13,7 @@ All notable changes documented here.
 - Evidence Lab: retraction, expression-of-concern and correction notices from Crossref and PubMed
 
 ### Changed
+- README now presents the website; the agents guide moved to doc/agents-setup.md
 - The former home page is now studio.html; old anchors redirect to it
 
 ### Fixed
