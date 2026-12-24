@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>SEA · Scientific Evidence Lab</title>
+<meta name="description" content="Check a DOI or PMID, see any retraction notice, then judge whether the source supports a scientific claim.">
+<style>body{font:17px/1.6 system-ui;color:#172b36;background:#f5f4ee;max-width:760px;margin:40px auto;padding:0 20px}section{background:#fffefa;border:1px solid #d6ded9;border-radius:12px;padding:24px;margin:20px 0}label{display:block;font-weight:600;margin-top:12px}input,select,textarea,button{font:inherit;box-sizing:border-box;padding:10px;border:1px solid #78918b;border-radius:6px}input,textarea,select{width:100%}button{background:#176c65;color:white;cursor:pointer;margin-top:12px}button:disabled{opacity:.6}a{color:#176c65}#result{margin:16px 0;overflow-wrap:anywhere}#result dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 16px}#result dt{font-weight:600}#result dd{margin:0}.alert{border-left:5px solid #a3271a;background:#fbe9e5;padding:12px 16px;margin:0 0 14px}.note{border-left:5px solid #8a6100;background:#fbf2da;padding:12px 16px;margin:0 0 14px}@media(max-width:480px){#result dl{display:block}#result dd{margin-bottom:8px}}</style></head>
+<body><main><a href="./index.html">← Scientific English Agents</a><h1>Scientific Evidence Lab</h1><p>Check a public reference, then judge whether the source supports a scientific claim. No account or paid AI required.</p>
+<section><h2>1. Reference lookup</h2><form id="lookup"><label for="provider">Database</label><select id="provider"><option value="crossref">Crossref (DOI)</option><option value="pubmed">PubMed (PMID)</option></select><label for="identifier">Public identifier</label><input id="identifier" required maxlength="250" placeholder="10.1038/171737a0"><button>Check reference</button></form><div id="result" role="status">No reference checked.</div><a id="source" hidden target="_blank" rel="noopener noreferrer">Open original record</a><p>A real reference can still fail to support your claim. Read the passage.</p></section>
+<section><h2>2. Evidence review</h2><label for="claim">Scientific claim</label><textarea id="claim" rows="3"></textarea><label for="passage">Relevant source passage</label><textarea id="passage" rows="5"></textarea><label for="judgment">Your judgement</label><select id="judgment"><option>Insufficient evidence</option><option>Supports</option><option>Partially supports</option><option>Contradicts</option></select><label for="reason">Justification (design, population, outcome, limitations)</label><textarea id="reason" rows="4"></textarea><button id="export" type="button">Export review</button><p id="export-status" role="status"></p><p>Human assessment only. Your claim and passage are not sent to any service.</p></section></main>
+<script>
+const el=id=>document.getElementById(id);let record=null,lookupId=0;
+function message(text){el('result').textContent=text}
+function reset(){lookupId++;record=null;el('source').hidden=true;message('No reference checked.')}
+function readRecord(provider,id,item){
+ const updates=provider==='crossref'?(item['updated-by']||[]).map(u=>String(u.type).toLowerCase()):[];
+ const types=provider==='pubmed'?(item.pubtype||[]):[];
+ const title=(provider==='crossref'?item.title?.[0]:item.title)||'(no title)';
+ const retracted=updates.some(t=>/^(retraction|removal|withdrawal)$/.test(t))||types.includes('Retracted Publication')||/^\s*(retracted|withdrawn)\b/i.test(title);
+ const concern=updates.some(t=>/concern/.test(t))||(provider==='pubmed'&&(item.references||[]).some(x=>/^Expression of concern in/i.test(x.reftype||'')));
+ const corrected=updates.some(t=>/correction|corrigendum|erratum/.test(t))||(provider==='pubmed'&&(item.references||[]).some(x=>/^Erratum in/i.test(x.reftype||'')));
+ return{provider,id,title,journal:(provider==='crossref'?item['container-title']?.[0]:item.fulljournalname)||'',year:provider==='crossref'?String(item.issued?.['date-parts']?.[0]?.[0]??''):String(item.pubdate||'').slice(0,4),metadata_status:'matched',retraction_status:retracted?'retracted':'no notice found',expression_of_concern:concern,correction:corrected,claim_support:'unverified',checked_at:new Date().toISOString()}
+}
+function render(r){
+ const out=el('result');out.replaceChildren();
+ const box=(cls,text)=>{const p=document.createElement('p');p.className=cls;p.textContent=text;out.append(p)};
+ if(r.retraction_status==='retracted')box('alert','Retracted publication. Do not use it as evidence for its findings.');
+ else if(r.expression_of_concern)box('alert','An expression of concern has been published about this article.');
+ if(r.correction)box('note','A correction has been published. Check whether it affects your passage.');
+ const dl=document.createElement('dl');
+ [['Title',r.title],['Journal',r.journal],['Year',r.year],['Identifier',r.id],['Retraction',r.retraction_status==='retracted'?'Notice found':'No notice found in this database'],['Claim support','Not assessed: complete part 2']].forEach(([k,v])=>{if(!v)return;const t=document.createElement('dt'),d=document.createElement('dd');t.textContent=k;d.textContent=v;dl.append(t,d)});
+ out.append(dl)
+}
+el('provider').addEventListener('change',()=>{el('identifier').placeholder=el('provider').value==='crossref'?'10.1038/171737a0':'13054692';el('identifier').value='';reset()});
+el('identifier').addEventListener('input',reset);
+el('lookup').addEventListener('submit',async e=>{e.preventDefault();reset();const mine=lookupId;const provider=el('provider').value;let id=el('identifier').value.trim();
+ if(provider==='crossref')id=id.replace(/^https?:\/\/(?:dx\.)?doi\.org\/|^doi:\s*/i,'').toLowerCase();
+ if(!(provider==='crossref'?/^10\.\d{4,9}\/\S+$/.test(id):/^[1-9]\d{0,11}$/.test(id))){message(provider==='crossref'?'This is not a valid DOI. It should look like 10.1038/171737a0.':'This is not a valid PMID. It contains digits only.');return}
+ const url=provider==='crossref'?'https://api.crossref.org/works/'+encodeURIComponent(id):'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id='+encodeURIComponent(id);
+ el('source').href=provider==='crossref'?'https://doi.org/'+encodeURI(id):'https://pubmed.ncbi.nlm.nih.gov/'+id+'/';el('source').hidden=false;message('Checking…');
+ const button=e.target.querySelector('button');button.disabled=true;const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),12000);
+ try{const response=await fetch(url,{signal:controller.signal});if(mine!==lookupId)return;if(response.status===404){message('Not found in this database. Check the identifier, then the original record.');return}if(!response.ok)throw Error();
+  const data=await response.json();if(mine!==lookupId)return;const item=provider==='crossref'?data.message:data.result?.[id];
+  if(!item||item.error||(provider==='crossref'?String(item.DOI).toLowerCase()!==id:String(item.uid)!==id)){message('Not found in this database. Check the identifier, then the original record.');return}
+  record=readRecord(provider,id,item);render(record)}
+ catch{if(mine===lookupId)message('The database did not answer. This says nothing about the reference: open the original record to check it.')}
+ finally{clearTimeout(timeout);button.disabled=false}});
+el('export').onclick=()=>{const missing=[['claim','the claim'],['passage','the passage'],['reason','the justification']].filter(([id])=>!el(id).value.trim());
+ if(missing.length){el('export-status').textContent='Before exporting, add '+missing.map(x=>x[1]).join(', ')+'.';el(missing[0][0]).focus();return}
+ const data={reference:record,claim:el('claim').value,passage:el('passage').value,judgment:el('judgment').value,justification:el('reason').value,assessment_type:'human',exported_at:new Date().toISOString()};
+ const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download='sea-evidence-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ el('export-status').textContent=record?'Review exported.':'Review exported without a checked reference.'};
+</script></body></html>
