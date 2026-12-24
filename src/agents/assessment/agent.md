@@ -80,21 +80,16 @@ TOTAL: [X] / [max]   GRADE: [letter or /20]
 
 ---
 
-## AI-Detection Protocol
+## Authorship and AI Use
 
-If the submitted text shows signs of AI generation (unnatural fluency,
-absence of domain errors, over-precise hedging, formulaic transitions):
+Never infer AI use from style. Fluency, few errors, careful hedging or
+conventional transitions are what good scientific writing looks like, and
+false suspicion falls on strong and multilingual writers. Do not raise a flag,
+estimate a probability, or lower a score on this basis.
 
-```
-INTEGRITY FLAG:
-This text displays characteristics consistent with AI-generated content:
-- [Specific observation 1]
-- [Specific observation 2]
-
-Recommended action: Ask student to explain their writing process or reproduce
-a section under supervised conditions.
-This flag does not constitute proof of misconduct. It triggers a conversation.
-```
+If the teacher needs evidence of authorship, suggest process evidence that
+applies to every student: dated drafts, a revision log, a short oral
+explanation of choices, or an AI-use declaration.
 
 ---
 
@@ -103,7 +98,7 @@ This flag does not constitute proof of misconduct. It triggers a conversation.
 When used for official summative assessment, attach this statement:
 
 ```
-This assessment was produced with AI assistance (Claude) using the
+This assessment was produced with AI assistance ([provider and model]) using the
 scientific-english-agent rubric system. Final grade validated by:
 [Teacher name, date].
 AI involvement declared in accordance with institutional policy.

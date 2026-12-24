@@ -1,5 +1,11 @@
 # Competency Map -- Approche par Competences (APC)
 
+> **Superseded for teaching design.** The framework is now
+> [`data/referentiel.json`](../data/referentiel.json), published as
+> `docs/referentiel.html` in French and English. The codes below name genres,
+> tasks and language resources rather than competencies in the APC sense. They
+> stay here only because the agent prompts still use them.
+
 This page is the single reference table for every competency code used
 across this repository (CLAUDE.md templates, progress trackers, rubrics,
 agent instructions). Each code maps to: a skill domain, the agent(s) that

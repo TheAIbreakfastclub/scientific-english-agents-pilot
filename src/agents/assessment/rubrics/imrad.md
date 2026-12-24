@@ -105,15 +105,18 @@ discourse markers, and clarity of argument progression.
 
 ---
 
-## Grade Conversion (French system / 20)
+## Reading the Score
 
-| Score /20 | CEFR Approximate | Level descriptor |
-|-----------|-----------------|-----------------|
-| 18–20 | C1–C2 | Professional / near-native scientific writer |
-| 15–17 | B2+ | Strong independent scientific writer |
-| 12–14 | B2 | Competent independent scientific writer |
-| 10–11 | B1+ | Basic functional scientific writing |
-| < 10 | B1 | Below expected threshold |
+| Score /20 | Meaning for this text |
+|-----------|-----------------------|
+| 18–20 | Meets professional expectations for this section |
+| 15–17 | Solid; minor revision |
+| 12–14 | Acceptable; targeted revision needed |
+| 10–11 | Partly functional; several criteria to rework |
+| < 10 | Below the expected threshold |
+
+This score describes one text. It is not a CEFR level: a level needs several
+samples, across activities, judged against CEFR descriptors.
 
 ---
 

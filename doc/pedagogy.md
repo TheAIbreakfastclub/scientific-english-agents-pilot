@@ -65,7 +65,6 @@ protocols create these exposures within authentic scientific texts.
 All levels and descriptors reference:
 - Council of Europe (2001). *Common European Framework of Reference for Languages.*
 - Council of Europe (2020). *CEFR Companion Volume.*
-- CEFR-AW (Academic Writing) extension descriptors where applicable.
 
 ---
 

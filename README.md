@@ -21,7 +21,7 @@ Scientific English Agents is an open-source system of AI-powered pedagogical too
 The system consists of:
 
 - **Six specialized AI agents** — each handles a different aspect of scientific communication (writing, reviewing, vocabulary, presenting, grammar, assessment)
-- **Three validated assessment rubrics** — aligned to CEFR B2–C1 levels
+- **Three assessment rubrics** (not yet empirically validated) — aligned to CEFR B2–C1 levels
 - **Complete pedagogical frameworks** — feedback protocols, error taxonomy, competency tracking
 - **Two AI providers** — Claude Code (Anthropic) or Python API (Mistral, EU-hosted)
 - **Full documentation** — for teachers, students, and developers
@@ -93,7 +93,7 @@ AI-use disclosure template for syllabi.
 - **Formative feedback at scale.** AI provides scaffolded feedback without writing student work.
 - **Competency-aligned.** Tracks CEFR levels and domain-specific skills (abstracts, IMRAD, presentations, peer review).
 - **Respects academic integrity.** The system guides and models; it never produces student submissions.
-- **Privacy-compliant.** RGPD support built in. Student data stays private (Mistral = EU hosting).
+- **Privacy-aware.** Anonymisation rules and an EU-hosted option (Mistral). Compliance depends on your institution's own set-up: ask your DPO.
 - **Free and modifiable.** CC-BY-4.0 licence. Adapt for your institution.
 
 ### For Students

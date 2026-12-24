@@ -1,6 +1,7 @@
 # Shared: CEFR Descriptors — Academic/Scientific Language Production
 # Used by: all agents (level calibration)
-# Source: CEFR 2001/2020, CEFR-AW (Academic Writing) extension
+# Working summary written for this project, informed by CEFR 2001 and the
+# Companion Volume (2020). Not official descriptors: check www.coe.int/lang-cefr
 
 ## B1 — Threshold
 **Written:** Can write simple, connected texts on familiar topics.
@@ -49,10 +50,10 @@ IMRAD moves executed with rhetorical sophistication.
 
 ## C2 — Mastery
 **Written:** Can write with clarity, precision, and nuance.
-Near-native range and accuracy. Genre conventions mastered.
+Very wide range and consistent accuracy. Genre conventions mastered.
 Can adapt register to audience (specialist / non-specialist).
 
-**Typical profile:** Native-level scientific writers; not a common course target.
+**Typical profile:** Rare as a course target. C2 does not mean "native speaker".
 
 ---
 
