@@ -1,4 +1,4 @@
-"""Embed the pedagogical sources of src/ into docs/index.html.
+"""Embed the pedagogical sources of src/ into docs/studio.html.
 
 Usage: python build/sync_sources.py [--check]
 --check exits with status 1 when the page is out of date (used by the tests).
@@ -9,7 +9,7 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGE = ROOT / "docs" / "index.html"
+PAGE = ROOT / "docs" / "studio.html"
 BLOCK = re.compile(r'(<script type="application/json" id="sea-workspace-data">)(.*?)(</script>)', re.S)
 
 
@@ -26,5 +26,5 @@ def rendered():
 if __name__ == "__main__":
     before, after = rendered()
     if "--check" in sys.argv:
-        sys.exit(0 if before == after else "docs/index.html is out of date: run build/sync_sources.py")
+        sys.exit(0 if before == after else "docs/studio.html is out of date: run build/sync_sources.py")
     PAGE.write_text(after, encoding="utf-8")

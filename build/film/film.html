@@ -1,0 +1,19 @@
+<!doctype html><body style="margin:0;background:#fff"><canvas id=c width=1280 height=720></canvas><script type="module">
+import{engine,mul,lookAt,STRIDE,rng,quat}from'/assets/engine.js';
+const c=document.getElementById('c'),r=rng(11),P=3,W=1280,H=720,SM=34;
+const words=[];for(let z=-34;z<16;z++){let x=0;const row=[];while(x<P-.02){let w=.09+r()*.2;if(P-x-w<.12)w=P-x-.045;row.push([x+w/2,w,r(),r()]);x+=w+.045}for(let k=-3;k<4;k++)for(const q of row)words.push([q[0]+k*P,z*.13,q[1],q[2],q[3],z])}
+const N=words.length+1,E=engine(c,N,{shadow:2048,opts:{antialias:false,preserveDrawingBuffer:true}}),gl=E.gl;gl.getExtension('EXT_color_buffer_float');gl.getExtension('EXT_float_blend');
+const mk=f=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texStorage2D(gl.TEXTURE_2D,1,f,W,H);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);const b=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,b);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);return[t,b]};
+const[ta,fa]=mk(gl.RGBA16F),[ts,fs]=mk(gl.RGBA8);const rb=gl.createRenderbuffer();gl.bindRenderbuffer(gl.RENDERBUFFER,rb);gl.renderbufferStorage(gl.RENDERBUFFER,gl.DEPTH_COMPONENT24,W,H);gl.bindFramebuffer(gl.FRAMEBUFFER,fs);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,rb);
+const p=gl.createProgram();for(const[t,s]of[[gl.VERTEX_SHADER,`#version 300 es
+void main(){vec2 q=vec2(gl_VertexID%2,gl_VertexID/2)*4.-1.;gl_Position=vec4(q,0,1);}`],[gl.FRAGMENT_SHADER,`#version 300 es
+precision highp float;uniform sampler2D t;uniform float k;out vec4 o;void main(){o=texelFetch(t,ivec2(gl_FragCoord.xy),0)*k;}`]]){const h=gl.createShader(t);gl.shaderSource(h,s);gl.compileShader(h);gl.attachShader(p,h)}gl.linkProgram(p);const k=gl.getUniformLocation(p,'k'),va=gl.createVertexArray();
+const quad=(tex,f,b)=>{gl.useProgram(p);gl.bindVertexArray(va);gl.bindFramebuffer(gl.FRAMEBUFFER,b);gl.viewport(0,0,W,H);gl.bindTexture(gl.TEXTURE_2D,tex);gl.uniform1f(k,f);gl.disable(gl.DEPTH_TEST);gl.disable(gl.CULL_FACE);gl.drawArrays(gl.TRIANGLES,0,3);gl.enable(gl.DEPTH_TEST);gl.enable(gl.CULL_FACE)};
+const I=new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]),M=[[1,.88,.18],[.48,.89,.52],[1,.56,.74],[1,.66,.30],[.44,.79,1]],d=new Float32Array(N*STRIDE);
+window.render=u=>{const f=1/Math.tan(.29),a=W/H,n=.4,F=30;d.set([0,-.5,0, 0,0,0,1, 60,1,60, .95,.965,.985],0);
+ words.forEach((w,i)=>{const o=(i+1)*STRIDE,wave=Math.max(0,Math.sin(2*Math.PI*(w[0]/P+w[1]*.17-u)+w[1]*.8)),h=.022+.24*wave**4*(.55+.45*w[3]),mark=w[4]>.972&&w[5]<4;const c=mark?M[Math.floor(w[3]*4.99)]:[.93,.95,.975];d.set([w[0],h/2,w[1],0,0,0,1,w[2],h,.082,...c],o)});E.upload(d,N);
+ gl.bindFramebuffer(gl.FRAMEBUFFER,fa);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+ const cam=[u*P,1.12,1.75],tgt=[u*P+.3,-.02,-.55];
+ for(let s=0;s<SM;s++){const g=s*2.39996,q=Math.sqrt((s+.5)/SM),jx=Math.cos(g)*q,jy=Math.sin(g)*q,L=.044;const e=[cam[0]+jx*L,cam[1]+jy*L*.8,cam[2]-jy*L*.5],V=lookAt(e,tgt),px=(((s*.754877)%1)-.5)*2/W,py=(((s*.56984)%1)-.5)*2/H;const Q=new Float32Array([f/a,0,0,0,0,f,0,0,px,py,(F+n)/(n-F),-1,0,0,2*F*n/(n-F),0]);
+  E.draw(N,{model:I,view:mul(Q,V),eye:e,sun:[-.75+jx*.07,.36+jy*.05,-.42],extent:4.2,center:[tgt[0],0,-.8],target:fs,soft:1,clear:[.93,.95,.97,1]});gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);quad(ts,1/SM,fa);gl.disable(gl.BLEND)}
+ quad(ta,1,null);return c.toDataURL('image/jpeg',.95)};document.title='ready:'+N;</script>

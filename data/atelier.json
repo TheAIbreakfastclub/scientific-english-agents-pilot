@@ -1,0 +1,1145 @@
+{
+ "disciplines": [
+  {
+   "id": "bio",
+   "label": {
+    "fr": "Biologie",
+    "en": "Biology"
+   },
+   "public": {
+    "fr": "des élèves de terminale",
+    "en": "final-year secondary school pupils"
+   },
+   "decider": {
+    "fr": "une agence publique de santé ou d’environnement",
+    "en": "a public health or environment agency"
+   },
+   "care": {
+    "fr": "Faites préciser l’organisme, les conditions et le témoin. Une corrélation n’est pas un mécanisme.",
+    "en": "Ask for the organism, the conditions and the control. A correlation is not a mechanism."
+   }
+  },
+  {
+   "id": "health",
+   "label": {
+    "fr": "Santé",
+    "en": "Health"
+   },
+   "public": {
+    "fr": "une association de patients",
+    "en": "a patient association"
+   },
+   "decider": {
+    "fr": "un comité hospitalier",
+    "en": "a hospital committee"
+   },
+   "care": {
+    "fr": "Utilisez des données publiées ou simulées, jamais celles d’un patient réel. Le travail ne vaut pas avis médical.",
+    "en": "Use published or simulated data, never those of a real patient. The work is not medical advice."
+   }
+  },
+  {
+   "id": "chem",
+   "label": {
+    "fr": "Physique-chimie",
+    "en": "Physics and chemistry"
+   },
+   "public": {
+    "fr": "les visiteurs d’un musée des sciences",
+    "en": "visitors to a science museum"
+   },
+   "decider": {
+    "fr": "une agence qui finance des équipements de recherche",
+    "en": "an agency that funds research equipment"
+   },
+   "care": {
+    "fr": "Exigez les unités, les incertitudes et les conditions de mesure.",
+    "en": "Require units, uncertainties and measurement conditions."
+   }
+  },
+  {
+   "id": "maths",
+   "label": {
+    "fr": "Maths-informatique",
+    "en": "Mathematics and computer science"
+   },
+   "public": {
+    "fr": "les utilisateurs d’un service en ligne",
+    "en": "users of an online service"
+   },
+   "decider": {
+    "fr": "un comité qui doit choisir un modèle",
+    "en": "a panel that must choose a model"
+   },
+   "care": {
+    "fr": "Faites énoncer les hypothèses, l’origine des données et ce que le modèle ne peut pas dire.",
+    "en": "Ask for the assumptions, the origin of the data and what the model cannot say."
+   }
+  },
+  {
+   "id": "eng",
+   "label": {
+    "fr": "Ingénierie",
+    "en": "Engineering"
+   },
+   "public": {
+    "fr": "les futurs utilisateurs d’un équipement",
+    "en": "the future users of a piece of equipment"
+   },
+   "decider": {
+    "fr": "un client industriel",
+    "en": "an industrial client"
+   },
+   "care": {
+    "fr": "Reliez chaque choix aux normes, au coût et à la sécurité.",
+    "en": "Tie each choice to standards, cost and safety."
+   }
+  },
+  {
+   "id": "earth",
+   "label": {
+    "fr": "Terre et environnement",
+    "en": "Earth and environment"
+   },
+   "public": {
+    "fr": "les habitants d’une commune exposée à un risque naturel",
+    "en": "residents of a town exposed to a natural hazard"
+   },
+   "decider": {
+    "fr": "un conseil municipal",
+    "en": "a town council"
+   },
+   "care": {
+    "fr": "Faites préciser les échelles d’espace et de temps, ainsi que les probabilités.",
+    "en": "Ask for scales of space and time, and for probabilities."
+   }
+  }
+ ],
+ "tasks": {
+  "litterature": [
+   {
+    "task": {
+     "fr": "Votre équipe constitue un dossier. Vous devez dire ce que votre source permet d’affirmer, et ce qu’elle ne permet pas d’affirmer.",
+     "en": "Your team is putting together a file. You must say what your source allows you to claim, and what it does not."
+    },
+    "product": {
+     "fr": "Une fiche de lecture d’une page, utilisable par l’équipe",
+     "en": "A one-page reading note that the team can use"
+    },
+    "traces": [
+     {
+      "fr": "Passages surlignés et commentés",
+      "en": "Highlighted passages with comments"
+     },
+     {
+      "fr": "Fiche de lecture",
+      "en": "Reading note"
+     },
+     {
+      "fr": "Note individuelle : une question restée sans réponse, justifiée",
+      "en": "Individual note: one unanswered question, with reasons"
+     }
+    ],
+    "science": {
+     "fr": "Chaque affirmation renvoie à un passage, une figure ou un tableau précis.",
+     "en": "Each claim points to a specific passage, figure or table."
+    },
+    "language": {
+     "fr": "Les verbes distinguent ce qui est observé, interprété ou supposé.",
+     "en": "Verbs distinguish what is observed, interpreted or hypothesised."
+    },
+    "note": {
+     "article": {
+      "fr": "Si l’article est long, limitez-vous au résumé, aux figures et à la discussion.",
+      "en": "If the article is long, use only the abstract, figures and discussion."
+     },
+     "theme": {
+      "fr": "Choisissez une source courte et fiable sur ce thème.",
+      "en": "Choose one short, reliable source on this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Deux sources ne concluent pas de la même façon. Vous préparez une recommandation pour {decider}.",
+     "en": "Two sources reach different conclusions. You are preparing a recommendation for {decider}."
+    },
+    "product": {
+     "fr": "Une note d’une page, présentée en cinq minutes",
+     "en": "A one-page brief, presented in five minutes"
+    },
+    "traces": [
+     {
+      "fr": "Tableau de confrontation annoté",
+      "en": "Annotated comparison table"
+     },
+     {
+      "fr": "Note finale",
+      "en": "Final brief"
+     },
+     {
+      "fr": "Court texte individuel : ce qui a confirmé ou modifié votre avis",
+      "en": "Short individual account: what confirmed or changed your view"
+     }
+    ],
+    "science": {
+     "fr": "La recommandation découle des méthodes comparées, pas du nombre de sources.",
+     "en": "The recommendation follows from the methods compared, not from the number of sources."
+    },
+    "language": {
+     "fr": "Les verbes de citation respectent la certitude exprimée par les auteurs.",
+     "en": "Reporting verbs respect the certainty expressed by the authors."
+    },
+    "note": {
+     "article": {
+      "fr": "Ajoutez au moins une source dont les résultats ou les conclusions diffèrent.",
+      "en": "Add at least one source whose results or conclusions differ."
+     },
+     "theme": {
+      "fr": "Choisissez deux sources dont les résultats ou les conclusions diffèrent.",
+      "en": "Choose two sources whose results or conclusions differ."
+     }
+    },
+    "uses": [
+     "read",
+     "speak",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Vous proposez un sujet de recherche. Votre encadrant doute que la question soit encore ouverte.",
+     "en": "You are proposing a research topic. Your supervisor doubts that the question is still open."
+    },
+    "product": {
+     "fr": "Un état de l’art de trois pages, qui aboutit à une question",
+     "en": "A three-page literature review leading to a question"
+    },
+    "traces": [
+     {
+      "fr": "Journal de recherche documentaire",
+      "en": "Search log"
+     },
+     {
+      "fr": "Version commentée par un pair",
+      "en": "Draft with a peer’s comments"
+     },
+     {
+      "fr": "Version finale et justification du périmètre",
+      "en": "Final version, with reasons for its scope"
+     }
+    ],
+    "science": {
+     "fr": "La question naît de limites repérées dans plusieurs sources.",
+     "en": "The question grows out of limitations found in several sources."
+    },
+    "language": {
+     "fr": "Le texte fait dialoguer les sources au lieu de les résumer l’une après l’autre.",
+     "en": "The text brings sources into dialogue instead of summarising them one by one."
+    },
+    "note": {
+     "article": {
+      "fr": "Cet article ouvre le corpus. Les étudiants le complètent.",
+      "en": "This article opens the corpus. Students add to it."
+     },
+     "theme": {
+      "fr": "Les étudiants constituent eux-mêmes le corpus.",
+      "en": "Students build the corpus themselves."
+     }
+    },
+    "uses": [
+     "read",
+     "write"
+    ]
+   }
+  ],
+  "etude": [
+   {
+    "task": {
+     "fr": "Un groupe partenaire doit refaire votre travail à partir de votre seul compte rendu, puis discuter votre figure principale.",
+     "en": "A partner group must repeat your work using only your report, then discuss your main figure."
+    },
+    "product": {
+     "fr": "Un compte rendu de deux pages, puis une version corrigée",
+     "en": "A two-page report, then a revised version"
+    },
+    "traces": [
+     {
+      "fr": "Première version",
+      "en": "First draft"
+     },
+     {
+      "fr": "Retours du groupe partenaire",
+      "en": "Feedback from the partner group"
+     },
+     {
+      "fr": "Version corrigée, avec une justification individuelle",
+      "en": "Revised version, with individual reasons"
+     }
+    ],
+    "science": {
+     "fr": "Le groupe partenaire peut refaire le travail et repérer ses incertitudes.",
+     "en": "The partner group can repeat the work and identify its uncertainties."
+    },
+    "language": {
+     "fr": "Les étapes s’enchaînent sans ambiguïté ; quantités et unités sont lisibles.",
+     "en": "Steps follow each other without ambiguity; quantities and units are clear."
+    },
+    "note": {
+     "article": {
+      "fr": "L’article sert de modèle de genre. Les étudiants rendent compte de leurs propres données, ou de données que vous fournissez.",
+      "en": "The article is a genre model. Students report on their own data, or on data you supply."
+     },
+     "theme": {
+      "fr": "Les étudiants rendent compte de leurs propres données sur ce thème, ou de données que vous fournissez.",
+      "en": "Students report on their own data on this topic, or on data you supply."
+     }
+    },
+    "uses": [
+     "write",
+     "interact"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Vous soumettez votre travail à un congrès étudiant. Le même résultat doit convaincre par écrit, puis devant votre poster.",
+     "en": "You submit your work to a student conference. The same result must convince in writing, then in front of your poster."
+    },
+    "product": {
+     "fr": "Un résumé de 250 mots, un poster et une présentation de trois minutes",
+     "en": "A 250-word abstract, a poster and a three-minute presentation"
+    },
+    "traces": [
+     {
+      "fr": "Résumé avant et après relecture",
+      "en": "Abstract before and after review"
+     },
+     {
+      "fr": "Poster",
+      "en": "Poster"
+     },
+     {
+      "fr": "Note individuelle : ce qui a changé entre l’écrit et l’oral",
+      "en": "Individual note: what changed between writing and speaking"
+     }
+    ],
+    "science": {
+     "fr": "La conclusion ne dépasse pas ce que montrent les données.",
+     "en": "The conclusion does not go beyond what the data show."
+    },
+    "language": {
+     "fr": "Le degré de certitude reste le même à l’écrit et à l’oral.",
+     "en": "The degree of certainty stays the same in writing and in speech."
+    },
+    "note": {
+     "article": {
+      "fr": "L’article sert de modèle de genre. Les étudiants rendent compte de leurs propres données, ou de données que vous fournissez.",
+      "en": "The article is a genre model. Students report on their own data, or on data you supply."
+     },
+     "theme": {
+      "fr": "Les étudiants rendent compte de leurs propres données sur ce thème, ou de données que vous fournissez.",
+      "en": "Students report on their own data on this topic, or on data you supply."
+     }
+    },
+    "uses": [
+     "write",
+     "speak"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Vous soutenez votre recherche devant des spécialistes qui découvrent votre projet.",
+     "en": "You are defending your research before specialists who are new to your project."
+    },
+    "product": {
+     "fr": "Un exposé de quinze minutes, suivi de dix minutes de questions",
+     "en": "A fifteen-minute talk, followed by ten minutes of questions"
+    },
+    "traces": [
+     {
+      "fr": "Plan argumenté",
+      "en": "Outline of the argument"
+     },
+     {
+      "fr": "Enregistrement ou grille d’observation",
+      "en": "Recording or observation grid"
+     },
+     {
+      "fr": "Retour individuel sur deux questions reçues",
+      "en": "Individual review of two questions received"
+     }
+    ],
+    "science": {
+     "fr": "La contribution est située, et ses limites servent l’argumentation.",
+     "en": "The contribution is positioned, and its limitations serve the argument."
+    },
+    "language": {
+     "fr": "Les réponses traitent la question posée, y compris quand elle dérange.",
+     "en": "Answers address the question asked, even when it is awkward."
+    },
+    "note": {
+     "article": {
+      "fr": "L’article sert de modèle de genre. Les étudiants présentent leur propre recherche.",
+      "en": "The article is a genre model. Students present their own research."
+     },
+     "theme": {
+      "fr": "Les étudiants présentent leur propre recherche sur ce thème.",
+      "en": "Students present their own research on this topic."
+     }
+    },
+    "uses": [
+     "speak",
+     "interact"
+    ]
+   }
+  ],
+  "debat": [
+   {
+    "task": {
+     "fr": "Un résultat frappant circule. Votre groupe décide s’il mérite d’être cité dans un dossier de cours.",
+     "en": "A striking result is circulating. Your group decides whether it deserves to be cited in a course file."
+    },
+    "product": {
+     "fr": "Une décision motivée en dix lignes, après discussion",
+     "en": "A reasoned decision in ten lines, after discussion"
+    },
+    "traces": [
+     {
+      "fr": "Fiche individuelle : deux questions sur les données",
+      "en": "Individual sheet: two questions about the data"
+     },
+     {
+      "fr": "Grille d’observation de la discussion",
+      "en": "Observation grid for the discussion"
+     },
+     {
+      "fr": "Décision écrite",
+      "en": "Written decision"
+     }
+    ],
+    "science": {
+     "fr": "Le groupe examine la comparaison et au moins une autre explication.",
+     "en": "The group examines the comparison and at least one other explanation."
+    },
+    "language": {
+     "fr": "Le désaccord porte sur les données et reste courtois.",
+     "en": "Disagreement is about the data and remains courteous."
+    },
+    "note": {
+     "article": {
+      "fr": "Isolez un seul résultat de l’article.",
+      "en": "Pick out a single result from the article."
+     },
+     "theme": {
+      "fr": "Choisissez un résultat précis, tiré d’une source vérifiable.",
+      "en": "Choose one specific result from a source that can be checked."
+     }
+    },
+    "uses": [
+     "read",
+     "listen",
+     "interact",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Deux jeux de résultats divergent. Vous plaidez une lecture devant {decider}, avant une décision commune.",
+     "en": "Two sets of results conflict. You argue for one reading before {decider}, ahead of a joint decision."
+    },
+    "product": {
+     "fr": "Un débat de vingt minutes et une décision écrite",
+     "en": "A twenty-minute debate and a written decision"
+    },
+    "traces": [
+     {
+      "fr": "Fiche d’arguments individuelle",
+      "en": "Individual argument sheet"
+     },
+     {
+      "fr": "Grille d’observation du débat",
+      "en": "Observation grid for the debate"
+     },
+     {
+      "fr": "Décision écrite",
+      "en": "Written decision"
+     }
+    ],
+    "science": {
+     "fr": "La décision découle de critères annoncés et tient compte des limites de chaque résultat.",
+     "en": "The decision follows from stated criteria and addresses the limits of each result."
+    },
+    "language": {
+     "fr": "L’adversaire juge la reformulation exacte, et la réponse porte bien sur cet argument.",
+     "en": "The opponent accepts the restatement as accurate, and the reply addresses that argument."
+    },
+    "note": {
+     "article": {
+      "fr": "Ajoutez au moins une source dont les résultats ou les conclusions diffèrent.",
+      "en": "Add at least one source whose results or conclusions differ."
+     },
+     "theme": {
+      "fr": "Choisissez deux sources dont les résultats ou les conclusions diffèrent.",
+      "en": "Choose two sources whose results or conclusions differ."
+     }
+    },
+    "uses": [
+     "read",
+     "listen",
+     "interact",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Vous expertisez le travail d’un autre groupe, puis vous répondez à l’expertise du vôtre.",
+     "en": "You review another group’s work, then respond to the review of your own."
+    },
+    "product": {
+     "fr": "Un rapport d’une page et une lettre de réponse",
+     "en": "A one-page report and a response letter"
+    },
+    "traces": [
+     {
+      "fr": "Rapport d’expertise individuel",
+      "en": "Individual review report"
+     },
+     {
+      "fr": "Lettre de réponse point par point",
+      "en": "Point-by-point response letter"
+     },
+     {
+      "fr": "Version révisée du travail",
+      "en": "Revised version of the work"
+     }
+    ],
+    "science": {
+     "fr": "Le rapport sépare les défauts majeurs des améliorations possibles.",
+     "en": "The report separates major flaws from possible improvements."
+    },
+    "language": {
+     "fr": "Chaque critique est précise, justifiée et suivie d’une piste.",
+     "en": "Each criticism is specific, justified and followed by a suggestion."
+    },
+    "note": {
+     "article": {
+      "fr": "L’article sert d’entraînement, avant que les groupes n’expertisent leurs travaux respectifs.",
+      "en": "The article is used for practice before groups review each other’s work."
+     },
+     "theme": {
+      "fr": "Les travaux expertisés sont ceux des étudiants sur ce thème.",
+      "en": "The work reviewed is the students’ own work on this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "write"
+    ]
+   }
+  ],
+  "publics": [
+   {
+    "task": {
+     "fr": "Des étudiants d’une autre filière ont besoin de cette notion pour leur projet. Ils ne connaissent pas votre vocabulaire.",
+     "en": "Students from another field need this idea for their project. They do not know your vocabulary."
+    },
+    "product": {
+     "fr": "Une explication de trois minutes, avec une analogie et un seul visuel",
+     "en": "A three-minute explanation with one analogy and a single visual"
+    },
+    "traces": [
+     {
+      "fr": "Liste des mots qui font obstacle",
+      "en": "List of words that get in the way"
+     },
+     {
+      "fr": "Visuel",
+      "en": "Visual"
+     },
+     {
+      "fr": "Note individuelle : ce qu’un auditeur a compris, et votre correction",
+      "en": "Individual note: what a listener understood, and your correction"
+     }
+    ],
+    "science": {
+     "fr": "L’analogie est juste, et sa limite est énoncée.",
+     "en": "The analogy is sound, and its limit is stated."
+    },
+    "language": {
+     "fr": "Un auditeur reformule l’idée principale sans jargon.",
+     "en": "A listener restates the main idea without jargon."
+    },
+    "note": {
+     "article": {
+      "fr": "Isolez une seule notion de l’article.",
+      "en": "Pick out a single idea from the article."
+     },
+     "theme": {
+      "fr": "Isolez une seule notion de ce thème.",
+      "en": "Pick out a single idea from this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "speak"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Vous présentez ce sujet devant {public}. Ce public veut savoir ce que cela change pour lui.",
+     "en": "You are presenting this subject to {public}. This audience wants to know what it means for them."
+    },
+    "product": {
+     "fr": "Une intervention de cinq minutes et un feuillet d’une page",
+     "en": "A five-minute talk and a one-page leaflet"
+    },
+    "traces": [
+     {
+      "fr": "Résultat d’origine et version adaptée, côte à côte",
+      "en": "Original result and adapted version, side by side"
+     },
+     {
+      "fr": "Retours d’un lecteur non spécialiste",
+      "en": "Feedback from a non-specialist reader"
+     },
+     {
+      "fr": "Justification individuelle de trois choix de mots",
+      "en": "Individual reasons for three word choices"
+     }
+    ],
+    "science": {
+     "fr": "Résultats, risques et inconnues restent exacts après simplification.",
+     "en": "Results, risks and unknowns remain accurate after simplification."
+    },
+    "language": {
+     "fr": "Un non-spécialiste reformule correctement le message principal.",
+     "en": "A non-specialist can correctly restate the main message."
+    },
+    "note": {
+     "article": {
+      "fr": "Vérifiez que le résultat concerne vraiment ce public. Sinon, changez de destinataire.",
+      "en": "Check that the result really matters to this audience. If not, change the audience."
+     },
+     "theme": {
+      "fr": "Vérifiez que ce thème concerne vraiment ce public. Sinon, changez de destinataire. Fournissez une source chiffrée et fiable.",
+      "en": "Check that this topic really matters to this audience. If not, change the audience. Supply a reliable source with figures."
+     }
+    },
+    "uses": [
+     "read",
+     "speak",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Une décision divise l’opinion. Vous préparez l’information scientifique pour {public}, puis pour {decider}.",
+     "en": "A decision divides opinion. You prepare the scientific information for {public}, then for {decider}."
+    },
+    "product": {
+     "fr": "Deux documents d’une page, à partir des mêmes données",
+     "en": "Two one-page documents based on the same data"
+    },
+    "traces": [
+     {
+      "fr": "Les deux documents",
+      "en": "Both documents"
+     },
+     {
+      "fr": "Tableau : ce qui est établi, incertain, ou relève d’un choix",
+      "en": "Table: what is established, uncertain, or a matter of choice"
+     },
+     {
+      "fr": "Bilan individuel des effets possibles du message",
+      "en": "Individual review of the message’s possible effects"
+     }
+    ],
+    "science": {
+     "fr": "Les deux versions ne se contredisent pas et séparent faits et choix.",
+     "en": "The two versions do not contradict each other and separate facts from choices."
+    },
+    "language": {
+     "fr": "Le registre change selon le public, sans changer le degré de certitude.",
+     "en": "The register changes with the audience; the degree of certainty does not."
+    },
+    "note": {
+     "article": {
+      "fr": "Vérifiez que l’article éclaire une vraie décision.",
+      "en": "Check that the article sheds light on a real decision."
+     },
+     "theme": {
+      "fr": "Choisissez une décision réelle liée à ce thème.",
+      "en": "Choose a real decision linked to this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "write"
+    ]
+   }
+  ],
+  "equipe": [
+   {
+    "task": {
+     "fr": "Votre équipe réalise une manipulation ou un calcul. Chaque membre détient une partie des consignes, en anglais.",
+     "en": "Your team carries out an experiment or a calculation. Each member holds part of the instructions, in English."
+    },
+    "product": {
+     "fr": "Le résultat obtenu et une trace d’une page",
+     "en": "The result and a one-page record"
+    },
+    "traces": [
+     {
+      "fr": "Trace de travail partagée",
+      "en": "Shared work record"
+     },
+     {
+      "fr": "Un incident, réel ou prévu par l’enseignant, et sa résolution",
+      "en": "One problem, real or planned by the teacher, and how it was solved"
+     },
+     {
+      "fr": "Note individuelle : une incompréhension levée",
+      "en": "Individual note: one misunderstanding resolved"
+     }
+    ],
+    "science": {
+     "fr": "Un autre groupe peut comprendre et réutiliser la trace.",
+     "en": "Another group can understand and reuse the record."
+    },
+    "language": {
+     "fr": "Les consignes critiques sont reformulées avant l’action.",
+     "en": "Critical instructions are restated before anyone acts."
+    },
+    "note": {
+     "article": {
+      "fr": "Tirez de l’article un protocole, des données ou une contrainte technique.",
+      "en": "Draw a protocol, data or a technical constraint from the article."
+     },
+     "theme": {
+      "fr": "Fournissez un protocole, des données ou un cahier des charges sur ce thème.",
+      "en": "Supply a protocol, data or a specification on this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "interact",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "Deux équipes doivent rendre un seul travail. Elles n’ont pas choisi la même méthode.",
+     "en": "Two teams must submit a single piece of work. They have not chosen the same method."
+    },
+    "product": {
+     "fr": "Un plan de travail commun et un relevé de décisions",
+     "en": "A shared work plan and a record of decisions"
+    },
+    "traces": [
+     {
+      "fr": "Position de départ de chaque équipe",
+      "en": "Each team’s starting position"
+     },
+     {
+      "fr": "Relevé de décisions",
+      "en": "Record of decisions"
+     },
+     {
+      "fr": "Bilan individuel de la coopération",
+      "en": "Individual review of the co-operation"
+     }
+    ],
+    "science": {
+     "fr": "La méthode retenue répond à la question commune, avec ses raisons.",
+     "en": "The method chosen answers the shared question, with reasons."
+    },
+    "language": {
+     "fr": "Chaque décision est reformulée par un membre de l’autre équipe, puis confirmée.",
+     "en": "Each decision is restated by a member of the other team, then confirmed."
+    },
+    "note": {
+     "article": {
+      "fr": "Tirez de l’article un protocole, des données ou une contrainte technique.",
+      "en": "Draw a protocol, data or a technical constraint from the article."
+     },
+     "theme": {
+      "fr": "Fournissez un protocole, des données ou un cahier des charges sur ce thème.",
+      "en": "Supply a protocol, data or a specification on this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "interact",
+     "write"
+    ]
+   },
+   {
+    "task": {
+     "fr": "En cours de projet, un écart remet le plan en cause. Vous informez votre responsable de projet et proposez une suite.",
+     "en": "During the project, a departure from the plan calls it into question. You inform your project leader and propose a way forward."
+    },
+    "product": {
+     "fr": "Une réunion de trente minutes et un relevé de décisions",
+     "en": "A thirty-minute meeting and a record of decisions"
+    },
+    "traces": [
+     {
+      "fr": "Message d’alerte initial",
+      "en": "Initial alert message"
+     },
+     {
+      "fr": "Relevé de décisions",
+      "en": "Record of decisions"
+     },
+     {
+      "fr": "Bilan individuel de la coopération",
+      "en": "Individual review of the co-operation"
+     }
+    ],
+    "science": {
+     "fr": "La décision s’appuie sur une analyse des conséquences scientifiques ou techniques.",
+     "en": "The decision rests on an analysis of scientific or technical consequences."
+    },
+    "language": {
+     "fr": "Chaque membre est invité à s’exprimer, et son apport est reformulé avant la décision.",
+     "en": "Each member is invited to speak, and their input is restated before the decision."
+    },
+    "note": {
+     "article": {
+      "fr": "Tirez de l’article un protocole, des données ou une contrainte technique.",
+      "en": "Draw a protocol, data or a technical constraint from the article."
+     },
+     "theme": {
+      "fr": "Fournissez un protocole, des données ou un cahier des charges sur ce thème.",
+      "en": "Supply a protocol, data or a specification on this topic."
+     }
+    },
+    "uses": [
+     "read",
+     "interact",
+     "write"
+    ]
+   }
+  ]
+ },
+ "phrases": {
+  "litterature": {
+   "base": [
+    "The authors show that …",
+    "The authors think that …",
+    "This may mean that …",
+    "The article does not say if …"
+   ],
+   "plus": [
+    "The authors interpret this as evidence that …",
+    "This finding is limited to …",
+    "The two studies differ in how they …",
+    "What remains unclear is whether …"
+   ]
+  },
+  "etude": {
+   "base": [
+    "First, we measured …",
+    "The results show that …",
+    "This may mean that …",
+    "One limitation is …"
+   ],
+   "plus": [
+    "Under these conditions, …",
+    "This suggests, but does not establish, that …",
+    "A possible explanation is …",
+    "This contrasts with earlier work, which …"
+   ]
+  },
+  "debat": {
+   "base": [
+    "Compared to what?",
+    "You are saying that … Is that right?",
+    "I agree, but …",
+    "Another explanation is …"
+   ],
+   "plus": [
+    "If I understand you correctly, you are saying that …",
+    "I take your point; however, …",
+    "The data do not allow us to rule out …",
+    "What evidence would change your mind?"
+   ]
+  },
+  "publics": {
+   "base": [
+    "It is like …, but …",
+    "This word means …",
+    "The important thing is …",
+    "Do you want an example?"
+   ],
+   "plus": [
+    "In practical terms, this means that …",
+    "The comparison stops working when …",
+    "What we know is …; what we do not know yet is …",
+    "Out of every 100 people, …"
+   ]
+  },
+  "equipe": {
+   "base": [
+    "Can you say that again, please?",
+    "So I need to …, right?",
+    "There is a problem with …",
+    "Who does what?"
+   ],
+   "plus": [
+    "Let me check that we mean the same thing by …",
+    "Before we go on, can we agree on …?",
+    "I need to flag something that affects the schedule.",
+    "We have not heard from … yet."
+   ]
+  }
+ },
+ "classroom": [
+  [
+   {
+    "fr": "Annoncer l’objectif",
+    "en": "State the aim"
+   },
+   [
+    "By the end of today, you will be able to …",
+    "Today’s language focus is …"
+   ]
+  ],
+  [
+   {
+    "fr": "Donner une consigne",
+    "en": "Give instructions"
+   },
+   [
+    "In pairs, take five minutes to …",
+    "Before you start, tell your partner what you have to do."
+   ]
+  ],
+  [
+   {
+    "fr": "Vérifier la compréhension",
+    "en": "Check understanding"
+   },
+   [
+    "Can you put that in your own words?",
+    "What would happen if we changed …?"
+   ]
+  ],
+  [
+   {
+    "fr": "Relancer sans corriger tout de suite",
+    "en": "Respond without correcting at once"
+   },
+   [
+    "Say a bit more about that.",
+    "So you are suggesting that … Is that right?"
+   ]
+  ]
+ ],
+ "colleague": [
+  {
+   "fr": "La question posée aux étudiants a-t-elle un sens dans votre discipline ?",
+   "en": "Does the question put to students make sense in your discipline?"
+  },
+  {
+   "fr": "Quelle erreur scientifique dois-je absolument repérer ?",
+   "en": "Which scientific error must I not miss?"
+  },
+  {
+   "fr": "Qu’est-ce qui compterait comme une bonne preuve ici ?",
+   "en": "What would count as good evidence here?"
+  }
+ ],
+ "steps": [
+  [
+   {
+    "fr": "Lancer",
+    "en": "Launch"
+   },
+   {
+    "fr": "Présentez la situation et son enjeu. Montrez les deux critères dès le départ.",
+    "en": "Present the situation and what is at stake. Show both criteria from the start."
+   }
+  ],
+  [
+   {
+    "fr": "Préparer",
+    "en": "Prepare"
+   },
+   {
+    "fr": "Les étudiants exploitent la source. Travaillez seulement la langue utile à la tâche.",
+    "en": "Students work on the source. Teach only the language the task needs."
+   }
+  ],
+  [
+   {
+    "fr": "Agir",
+    "en": "Act"
+   },
+   {
+    "fr": "Les étudiants réalisent la tâche devant un vrai destinataire, même joué.",
+    "en": "Students carry out the task for a real audience, even a role-played one."
+   }
+  ],
+  [
+   {
+    "fr": "Revenir",
+    "en": "Look back"
+   },
+   {
+    "fr": "Donnez un retour. Faites réviser, puis annoncez la prochaine situation où la compétence servira.",
+    "en": "Give feedback. Have students revise, then announce the next situation that will call on the competency."
+   }
+  ]
+ ],
+ "language_groups": [
+  [
+   "read",
+   {
+    "fr": "Lire",
+    "en": "Reading"
+   },
+   "reading"
+  ],
+  [
+   "listen",
+   {
+    "fr": "Écouter",
+    "en": "Listening"
+   },
+   "listening"
+  ],
+  [
+   "speak",
+   {
+    "fr": "Présenter à l’oral",
+    "en": "Presenting"
+   },
+   "oral"
+  ],
+  [
+   "interact",
+   {
+    "fr": "Discuter",
+    "en": "Discussing"
+   },
+   "discussion"
+  ],
+  [
+   "write",
+   {
+    "fr": "Écrire",
+    "en": "Writing"
+   },
+   "written"
+  ]
+ ],
+ "scale_group": {
+  "reading": "read",
+  "text": "read",
+  "listening": "listen",
+  "oral": "speak",
+  "data": "speak",
+  "adapt": "speak",
+  "discussion": "interact",
+  "coop": "interact",
+  "peers": "interact",
+  "written": "write"
+ },
+ "help": {
+  "read": {
+   "A2": {
+    "fr": "Donnez des figures, des légendes et de très courts extraits, avec un glossaire.",
+    "en": "Give figures, captions and very short extracts, with a glossary."
+   },
+   "B1": {
+    "fr": "Choisissez deux ou trois passages clés. Donnez une question par passage.",
+    "en": "Choose two or three key passages. Give one question per passage."
+   },
+   "B2": {
+    "fr": "Donnez le document authentique, avec un parcours de lecture.",
+    "en": "Give the authentic document, with a reading path."
+   },
+   "C1": {
+    "fr": "Donnez le document entier. Faites travailler l’implicite et la position des auteurs.",
+    "en": "Give the whole document. Work on what is implied and on the authors’ stance."
+   }
+  },
+  "listen": {
+   "A2": {
+    "fr": "Appuyez l’écoute sur des visuels. Annoncez le plan et répétez les mots clés.",
+    "en": "Support listening with visuals. Announce the outline and repeat key words."
+   },
+   "B1": {
+    "fr": "Donnez le plan et le lexique avant l’exposé. Prévoyez des pauses.",
+    "en": "Give the outline and vocabulary before the talk. Plan pauses."
+   },
+   "B2": {
+    "fr": "Donnez une grille d’écoute qui sépare faits et opinions.",
+    "en": "Give a listening grid that separates facts from opinions."
+   },
+   "C1": {
+    "fr": "Demandez une synthèse critique de l’exposé.",
+    "en": "Ask for a critical summary of the talk."
+   }
+  },
+  "speak": {
+   "A2": {
+    "fr": "Prévoyez un visuel par idée, des phrases modèles et une répétition en binôme.",
+    "en": "Plan one visual per idea, model sentences and a rehearsal in pairs."
+   },
+   "B1": {
+    "fr": "Faites répéter une fois. Préparez deux questions probables.",
+    "en": "Have students rehearse once. Prepare two likely questions."
+   },
+   "B2": {
+    "fr": "Limitez les notes à des mots clés. Travaillez les transitions.",
+    "en": "Limit notes to key words. Work on transitions."
+   },
+   "C1": {
+    "fr": "Faites adapter le propos à une interruption ou à une objection.",
+    "en": "Have students adapt to an interruption or an objection."
+   }
+  },
+  "interact": {
+   "A2": {
+    "fr": "Travaillez en binôme, avec des rôles et des phrases à disposition.",
+    "en": "Work in pairs, with roles and phrases to hand."
+   },
+   "B1": {
+    "fr": "Laissez un temps de préparation avant l’échange. Donnez un rôle à chacun.",
+    "en": "Allow preparation time before the exchange. Give everyone a role."
+   },
+   "B2": {
+    "fr": "Demandez de reformuler avant de répondre. Confiez la synthèse à un étudiant.",
+    "en": "Ask students to restate before replying. Have one student summarise."
+   },
+   "C1": {
+    "fr": "Confiez l’animation, y compris la gestion des désaccords.",
+    "en": "Ask students to lead, including handling disagreements."
+   }
+  },
+  "write": {
+   "A2": {
+    "fr": "Donnez un modèle à compléter, phrase par phrase.",
+    "en": "Give a model to complete, sentence by sentence."
+   },
+   "B1": {
+    "fr": "Donnez un plan et des connecteurs. Prévoyez une révision guidée.",
+    "en": "Give an outline and linking words. Plan a guided revision."
+   },
+   "B2": {
+    "fr": "Faites comparer deux exemples du genre avant d’écrire.",
+    "en": "Have students compare two examples of the genre before writing."
+   },
+   "C1": {
+    "fr": "Travaillez la nuance, la concision et la position de l’auteur.",
+    "en": "Work on nuance, concision and the author’s stance."
+   }
+  }
+ }
+}

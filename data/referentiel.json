@@ -1,5 +1,5 @@
 {
- "version": "0.2",
+ "version": "0.4",
  "status": {
   "fr": "Version de travail, à faire relire par un didacticien",
   "en": "Working draft, to be reviewed by a language-education specialist"
@@ -113,7 +113,8 @@
     "reading",
     "text",
     "data",
-    "oral"
+    "oral",
+    "written"
    ],
    "example": {
     "discipline": {
@@ -220,7 +221,7 @@
        "en": "Treat a figure as an argument, not an illustration"
       },
       {
-       "fr": "Faire sentir au lecteur ce qui a été fait, observé ou déduit",
+       "fr": "Montrer clairement au lecteur ce qui a été fait, observé ou déduit",
        "en": "Make clear to readers what was done, observed or inferred"
       }
      ]
@@ -585,7 +586,8 @@
     "adapt",
     "text",
     "oral",
-    "reading"
+    "reading",
+    "written"
    ],
    "example": {
     "discipline": {
@@ -741,7 +743,8 @@
    "scales": [
     "coop",
     "peers",
-    "discussion"
+    "discussion",
+    "written"
    ],
    "example": {
     "discipline": {
@@ -793,16 +796,16 @@
  ],
  "stages": [
   {
-   "fr": "Niveau 1 · repère L1-L2",
-   "en": "Level 1 · around years 1-2"
+   "fr": "Niveau 1 (repère : L1-L2)",
+   "en": "Level 1 (around years 1-2)"
   },
   {
-   "fr": "Niveau 2 · repère L3-M1",
-   "en": "Level 2 · around year 3-Master 1"
+   "fr": "Niveau 2 (repère : L3-M1)",
+   "en": "Level 2 (around year 3 to Master 1)"
   },
   {
-   "fr": "Niveau 3 · repère M2",
-   "en": "Level 3 · around Master 2"
+   "fr": "Niveau 3 (repère : M2)",
+   "en": "Level 3 (around Master 2)"
   }
  ],
  "cefr": [
@@ -1131,8 +1134,8 @@
    "en": "Does it require students to combine science, language and method?"
   },
   {
-   "fr": "Peut-on la réussir en récitant ? Si oui, revoyez-la.",
-   "en": "Could students succeed by reciting? If so, rework it."
+   "fr": "Peut-on réussir la tâche en récitant ? Si oui, revoyez-la.",
+   "en": "Could students complete the task by reciting? If so, rework it."
   },
   {
    "fr": "Les étudiants auront-ils un retour, puis l’occasion de s’en servir ?",
@@ -1153,21 +1156,21 @@
    "en": "Year landmarks are indicative. They have not been validated with students."
   },
   {
+   "fr": "Les alertes de niveau de l’atelier relèvent d’un jugement pédagogique, pas de mesures.",
+   "en": "The workshop’s level alerts are based on teaching judgement, not on measurements."
+  },
+  {
    "fr": "Les repères CECRL sont des reformulations abrégées. Le texte du Conseil de l’Europe fait foi.",
    "en": "CEFR landmarks are shortened paraphrases. The Council of Europe text is authoritative."
   }
  ],
  "sources": [
   [
-   "Tardif, J. (2006). L’évaluation des compétences. Chenelière Éducation.",
-   ""
-  ],
-  [
    "Université de Strasbourg (2021). Comprendre l’approche par compétences : livret Tardif.",
    "https://adces.unistra.fr/wp-content/uploads/2021/10/Livret-tardif.pdf"
   ],
   [
-   "Georges, F. & Poumay, M. (2020). Rédiger le référentiel de compétences du BUT. ADIUT.",
+   "Georges, F. & Poumay, M. (2020). Rédiger le référentiel de compétences du BUT. ADIUT, LabSET-ULiège.",
    "https://orbi.uliege.be/bitstream/2268/252906/1/IMPRIMER_%20Guide_competences_ADIUT_FINAL.pdf"
   ],
   [
@@ -1239,6 +1242,36 @@
     "fr": "codes jamais définis, abandonnés",
     "en": "codes never defined, dropped"
    }
+  ]
+ ],
+ "further": [
+  [
+   "Tardif, J. (2006). L’évaluation des compétences. Chenelière Éducation.",
+   ""
+  ],
+  [
+   "Poumay, M., Tardif, J. & Georges, F. (2017). Organiser la formation à partir des compétences. De Boeck Supérieur.",
+   ""
+  ],
+  [
+   "Guillemette, F. (2021). L’approche par compétences dans la programmation pédagogique. Enjeux et société, 8(2), 140-169.",
+   "https://doi.org/10.7202/1078492ar"
+  ],
+  [
+   "Kaddouri, M. (2022). Enjeux et tension autour de l’approche par compétences. Revue des sciences de l’éducation, 48(2).",
+   "https://id.erudit.org/iderudit/1098337ar"
+  ],
+  [
+   "Taillefer, G. (2013). CLIL in higher education: the (perfect?) crossroads of ESP and didactic reflection. ASp, 63, 31-53.",
+   ""
+  ],
+  [
+   "Piquer-Píriz, A. M. & Castellano-Risco, I. O. (2021). Lecturers’ training needs in EMI programmes: beyond language competence. Alicante Journal of English Studies, 34, 83-105.",
+   "https://doi.org/10.14198/raei.2021.34.05"
+  ],
+  [
+   "Deroey, K. L. B. (2023). English medium instruction lecturer training programmes: content, delivery, ways forward. Journal of English for Academic Purposes, 62, 101223.",
+   ""
   ]
  ]
 }

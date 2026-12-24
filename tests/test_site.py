@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "referentiel.json").read_text(encoding="utf-8"))
 
 
-@pytest.mark.parametrize("script", ["sync_sources.py", "render_referentiel.py"])
+@pytest.mark.parametrize("script", ["sync_sources.py", "build_site.py"])
 def test_generated_pages_are_up_to_date(script):
     run = subprocess.run([sys.executable, str(ROOT / "build" / script), "--check"], capture_output=True, text=True)
     assert run.returncode == 0, run.stderr
@@ -60,7 +60,7 @@ def test_cefr_landmarks_cover_a2_to_c1():
 
 
 def test_prompts_do_not_judge_authorship_from_style():
-    for path in ("src/agents/assessment/agent.md", "skills/assessment/SKILL.md", "docs/index.html"):
+    for path in ("src/agents/assessment/agent.md", "skills/assessment/SKILL.md", "docs/studio.html"):
         assert "INTEGRITY FLAG" not in (ROOT / path).read_text(encoding="utf-8")
 
 
@@ -68,3 +68,29 @@ def test_local_links_exist():
     for page in (ROOT / "docs").glob("*.html"):
         for link in re.findall(r'(?:href|src)="(?!https?:|#|data:|mailto:)([^"#?]+)', page.read_text(encoding="utf-8")):
             assert (page.parent / link).exists(), f"{page.name}: {link}"
+
+
+def test_workshop_content_is_complete():
+    content = json.loads((ROOT / "data" / "atelier.json").read_text(encoding="utf-8"))
+    for path, text in walk(content):
+        assert set(text) == {"fr", "en"} and all(v.strip() for v in text.values()), path
+    ids = {c["id"] for c in DATA["competences"]}
+    assert set(content["tasks"]) == set(content["phrases"]) == ids
+    for tasks in content["tasks"].values():
+        assert len(tasks) == 3
+        for task in tasks:
+            assert len(task["traces"]) == 3
+            assert task["uses"] and set(task["uses"]) <= set(content["help"])
+            assert set(task["note"]) == {"article", "theme"}
+            for lang in ("fr", "en"):
+                assert set(re.findall(r"{(\w+)}", task["task"][lang])) <= {"public", "decider"}
+    assert {s["id"] for s in DATA["cefr"]} == set(content["scale_group"])
+    for group, _, _ in content["language_groups"]:
+        assert set(content["help"][group]) == {"A2", "B1", "B2", "C1"}
+
+
+def test_pages_load_nothing_from_third_parties():
+    for name in ("index", "atelier", "referentiel", "apc"):
+        page = (ROOT / "docs" / f"{name}.html").read_text(encoding="utf-8")
+        assert not re.findall(r'<(?:script|img|video|source|iframe)[^>]+src="https?:', page)
+        assert not re.findall(r'<link[^>]+rel="(?:stylesheet|preload)"[^>]+href="https?:', page)

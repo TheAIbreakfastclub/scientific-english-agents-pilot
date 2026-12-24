@@ -6,9 +6,14 @@ All notable changes documented here.
 
 ### Added
 - data/referentiel.json: bilingual competency framework (five competencies, three levels, CEFR landmarks A2-C1), published as docs/referentiel.html
-- build/render_referentiel.py and build/sync_sources.py: generated pages, checked by tests/test_site.py
+- New bilingual site: 3D home page with an original background film, workshop (atelier.html), framework, guide to the competency-based approach (apc.html), references on every page
+- data/atelier.json: fifteen task templates, six disciplines, language support by activity and CEFR level
+- build/build_site.py and build/sync_sources.py: generated pages, checked by tests/test_site.py; build/film/film.html renders the background film
 - Studio: competency, success criterion and transfer for each example; metadata, icon and licence link
 - Evidence Lab: retraction, expression-of-concern and correction notices from Crossref and PubMed
+
+### Changed
+- The former home page is now studio.html; old anchors redirect to it
 
 ### Fixed
 - Studio: learner text is kept when the agent or mode changes; "Use your own text" opens the matching agent; cut-off responses are reported; the key survives a failed request
